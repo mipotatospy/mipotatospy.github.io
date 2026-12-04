@@ -17,16 +17,34 @@
       }
     ],
     "linkedInUrl": "https://www.linkedin.com/company/marilisa-allegrini/",
+    "email": "info@marilisa-allegrini.com",
     "instagramHandle": "https://www.instagram.com/marilisa.allegrini/",
     "instagramUrl": "https://www.instagram.com/marilisa.allegrini/",
-    "email": "info@marilisa-allegrini.com",
     "personalBio": "Marilisa Allegrini is an Italian wine entrepreneur known as “Lady Amarone” for her role in promoting Valpolicella wines worldwide. With over four decades of experience, she leads the Marilisa Allegrini Group alongside her daughters, Carlotta and Caterina, bringing together three prestigious estates: Villa Della Torre, Poggio al Tesoro and San Polo. In 2020, she was awarded the title of Cavaliere del Lavoro in recognition of her contribution to Italian business.",
     "companyBio": "Founded in 2024, Marilisa Allegrini Group is a family-owned Italian wine company led by Marilisa Allegrini alongside her daughters, Carlotta and Caterina. Bringing together Villa Della Torre in Veneto and Poggio al Tesoro and San Polo in Tuscany, the group combines winemaking, hospitality and a passion for art, celebrating the character and traditions of each territory.",
     "generalBio": "Marilisa Allegrini, known as “Lady Amarone,” is an Italian wine entrepreneur with over four decades of experience promoting Italian wines worldwide. Alongside her daughters, Carlotta and Caterina, she leads the Marilisa Allegrini Group, uniting Villa Della Torre in Veneto with Poggio al Tesoro and San Polo in Tuscany through a shared passion for wine, art and hospitality.",
     "imagePath": "assets/producers/marilisa-allegrini.webp",
     "imageAlt": "Portrait of Marilisa Allegrini",
-    "sortOrder": 1,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 1,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "micaela-pallini",
@@ -38,16 +56,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/micaela-pallini-4bb233a",
+    "email": "info@pallini.com",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@pallini.com",
     "personalBio": "Micaela Pallini is an Italian entrepreneur and President and CEO of Pallini S.p.A., representing the fifth generation of her family’s historic spirits company. Trained in chemistry, she combines scientific expertise with a passion for Italian liqueurs, supporting product innovation and international growth. She served as President of Federvini from 2021 to 2025 and was named Cavaliere del Lavoro in 2026.",
     "companyBio": "Pallini S.p.A. is a family-owned Italian spirits company founded in 1875 and based in Rome. Best known for Pallini Limoncello, it also produces traditional liqueurs, including Mistrà and Sambuca, alongside a range of syrups. Led by fifth-generation President and CEO Micaela Pallini, the company combines a longstanding family heritage with innovation and an international presence.",
     "generalBio": "Micaela Pallini is President and CEO of Pallini S.p.A., a family-owned Italian spirits company founded in 1875 and based in Rome. Representing the fifth generation, she combines her background in chemistry with a passion for Italian craftsmanship, guiding the company behind the renowned Pallini Limoncello through innovation and international growth.",
     "imagePath": "assets/producers/micaela-pallini.webp",
     "imageAlt": "Portrait of Micaela Pallini",
-    "sortOrder": 2,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 2,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "nadia-zenato",
@@ -59,16 +95,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/nadiazenato",
+    "email": "info@zenato.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@zenato.it",
     "personalBio": "Nadia Zenato is an Italian wine entrepreneur and co-owner of her family’s winery, which she leads alongside her brother, Alberto. Responsible for marketing, communications and international development, she promotes the wines of Lugana and Valpolicella worldwide while carrying forward the legacy of her parents, Sergio and Carla Zenato.",
     "companyBio": "Zenato is a family-owned Italian winery founded in 1960 by Sergio Zenato and Carla Prospero near Lake Garda. Known for its Lugana, Amarone della Valpolicella and Ripassa wines, the company combines respect for local grape varieties with a commitment to quality and innovation. Today, Nadia and Alberto Zenato carry forward their parents’ legacy, sharing the character of their wine regions with audiences worldwide.",
     "generalBio": "Nadia Zenato is an Italian wine entrepreneur who leads Zenato alongside her brother, Alberto. Founded by their parents in 1960 near Lake Garda, the family winery is known for its Lugana, Amarone and Ripassa wines. Nadia oversees marketing and international development, sharing her family’s winemaking heritage with audiences worldwide.",
     "imagePath": "assets/producers/nadia-zenato.webp",
     "imageAlt": "Portrait of Nadia Zenato",
-    "sortOrder": 3,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 3,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "chiara-lungarotti",
@@ -80,16 +134,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/chiara-lungarotti-7a4708b7",
+    "email": "chiara@lungarotti.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "chiara@lungarotti.it",
     "personalBio": "Chiara Lungarotti is an Italian wine entrepreneur and CEO of her family’s winery, Lungarotti, in Umbria. A graduate in agriculture with a specialisation in viticulture, she has led the company since 1999. Her work combines innovation, sustainability and respect for tradition, carrying forward her father Giorgio’s legacy and her deep connection to the region.",
     "companyBio": "Lungarotti is a family-owned Italian winery founded by Giorgio Lungarotti in the early 1960s in Torgiano, Umbria. Today, under the leadership of Chiara Lungarotti, the company combines its winemaking heritage with innovation and sustainable practices, celebrating the region’s character through its wines and its commitment to wine culture and hospitality.",
     "generalBio": "Chiara Lungarotti is an Italian wine entrepreneur and CEO of Lungarotti, the family winery founded by her father Giorgio in Torgiano, Umbria, in the early 1960s. Trained in agriculture and viticulture, she has led the company since 1999, combining innovation and sustainability with a commitment to her family’s winemaking heritage and the region’s traditions.",
     "imagePath": "assets/producers/chiara-lungarotti.webp",
     "imageAlt": "Portrait of Chiara Lungarotti",
-    "sortOrder": 4,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 4,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "marina-cvetic",
@@ -101,16 +173,34 @@
       }
     ],
     "linkedInUrl": "https://www.linkedin.com/company/masciarelli-tenute-agricole/",
+    "email": "info@masciarelli.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@masciarelli.it",
     "personalBio": "Marina Cvetić is a wine entrepreneur who leads Masciarelli Tenute Agricole in Abruzzo alongside her daughter, Miriam Lee. After building the business with her husband, Gianni Masciarelli, she continued its development following his death in 2008. Her work has helped bring the region’s wines to international audiences while strengthening the family’s commitment to hospitality and its local heritage.",
     "companyBio": "Masciarelli Tenute Agricole is an Abruzzo wine producer founded by Gianni Masciarelli in 1981 and based in San Martino sulla Marrucina. Its vineyards span the region’s four provinces, with wines including Montepulciano d’Abruzzo and Trebbiano d’Abruzzo. The family business also produces olive oil and welcomes guests at Castello di Semivicoli.",
     "generalBio": "Marina Cvetić leads Masciarelli Tenute Agricole alongside her daughter, Miriam Lee, continuing the work she began with Gianni Masciarelli. Based in Abruzzo, the family winery is known for its Montepulciano and Trebbiano wines, combining regional identity with international reach and wine tourism at Castello di Semivicoli.",
     "imagePath": "assets/producers/marina-cvetic.webp",
     "imageAlt": "Portrait of Marina Cvetić",
-    "sortOrder": 5,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 5,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "miriam-lee-masciarelli",
@@ -122,16 +212,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/miriam-lee-masciarelli-624a82b7",
+    "email": "info@masciarelli.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@masciarelli.it",
     "personalBio": "Miriam Lee Masciarelli is a wine entrepreneur and brand ambassador who helps lead her family’s Abruzzo winery alongside her mother, Marina Cvetić. The eldest daughter of founder Gianni Masciarelli, she represents the next generation of the business. Her work includes promoting its wines internationally and developing projects that connect wine, contemporary art and hospitality.",
     "companyBio": "Masciarelli Tenute Agricole is a family wine business based in San Martino sulla Marrucina, Abruzzo. Founded in 1981, it produces wines from estate vineyards across the region, including its Villa Gemma and Marina Cvetić collections. Its activities also encompass olive oil, wine distribution and hospitality at Castello di Semivicoli.",
     "generalBio": "Miriam Lee Masciarelli represents the next generation of Masciarelli Tenute Agricole, the Abruzzo winery founded by her father, Gianni. Working with her mother, Marina Cvetić, she shares the family’s wines with international audiences and brings contemporary art and hospitality into its continuing story.",
     "imagePath": "assets/producers/miriam-lee-masciarelli.webp",
     "imageAlt": "Portrait of Miriam Lee Masciarelli",
-    "sortOrder": 6,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 6,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "roberta-bricolo",
@@ -143,16 +251,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/roberta-bricolo-81a03820b",
+    "email": "gorgo@cantinagorgo.com",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "gorgo@cantinagorgo.com",
     "personalBio": "Roberta Bricolo leads Gorgo, the family winery established by her parents, Alberta and Roberto, in Custoza. Originally trained as a lawyer, she returned to the family’s winemaking roots and began converting its vineyards to organic farming in 2014. Her approach focuses on regional grape varieties and wines that express the landscape between Verona and Lake Garda.",
     "companyBio": "Gorgo is a family winery founded in 1975 in Custoza, near Verona and Lake Garda. Led by Roberta Bricolo, it cultivates certified organic vineyards and produces wines rooted in the area’s traditions, including Custoza, Bardolino and Chiaretto. The estate combines local varieties with a focus on sustainable vineyard management.",
     "generalBio": "Roberta Bricolo is the proprietor of Gorgo, the Custoza winery founded by her parents in 1975. A former lawyer, she has guided its transition to organic viticulture, producing wines that reflect the grape varieties and landscape of the area between Verona and Lake Garda.",
     "imagePath": "assets/producers/roberta-bricolo.webp",
     "imageAlt": "Portrait of Roberta Bricolo",
-    "sortOrder": 7,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 7,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "alicia-lini",
@@ -164,16 +290,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/alicia-lini-654a592a",
+    "email": "info@lini910.it",
     "instagramHandle": "https://www.instagram.com/alicialini/",
     "instagramUrl": "https://www.instagram.com/alicialini/",
-    "email": "info@lini910.it",
     "personalBio": "Alicia Lini represents the fourth generation of her family’s Lini 910 winery in Correggio, Emilia-Romagna. She promotes the family’s wines internationally, helping introduce audiences to the diversity and quality of Lambrusco. Her work carries forward a winemaking tradition that dates to her great-grandfather Oreste’s founding of the business in 1910.",
     "companyBio": "Lini 910 is a family winery founded by Oreste Lini in Correggio in 1910. Rooted in Emilia-Romagna’s Lambrusco tradition, it produces sparkling wines using both tank and traditional bottle-fermentation methods. The family’s activities also include traditional balsamic vinegar from Reggio Emilia.",
     "generalBio": "Alicia Lini is the fourth-generation representative of Lini 910, her family’s historic winery in Correggio. Founded in 1910, the estate is dedicated to Lambrusco and sparkling wines. Alicia shares this Emilian heritage internationally, highlighting the variety and craftsmanship behind the family’s production.",
     "imagePath": "assets/producers/alicia-lini.webp",
     "imageAlt": "Portrait of Alicia Lini",
-    "sortOrder": 8,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 8,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "giovanna-caponi",
@@ -185,16 +329,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/giovanna-caponi-b391341b7",
+    "email": "cantina@lepalaie.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "cantina@lepalaie.it",
     "personalBio": "Giovanna Caponi leads Le Palaie, the wine estate and agriturismo created by her father, Nino Angelo Caponi, in Tuscany’s Alta Valdera. She took over following his death in 2020, bringing experience from the family’s logistics business. Working with a team of trusted collaborators, she continues his commitment to wine, agriculture and welcoming visitors.",
     "companyBio": "Le Palaie is a family estate in Peccioli, Tuscany, established by Nino Angelo Caponi in 1996. The property combines vineyards, olive groves and woodland with a winery, accommodation and event spaces. Its wines and hospitality reflect the landscape of Alta Valdera and the Caponi family’s attachment to the area.",
     "generalBio": "Giovanna Caponi leads Le Palaie in Peccioli, continuing the estate founded by her father, Nino, in 1996. The Tuscan property brings together wine production, olive growing and agriturismo. Giovanna carries forward its family identity through a close relationship with the land and a focus on hospitality.",
     "imagePath": "assets/producers/giovanna-caponi.webp",
     "imageAlt": "Portrait of Giovanna Caponi",
-    "sortOrder": 9,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 9,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "filomena-iacobucci",
@@ -206,16 +368,34 @@
       }
     ],
     "linkedInUrl": "Not publicly verified",
+    "email": "info@terrestregate.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@terrestregate.it",
     "personalBio": "Filomena Iacobucci helps lead Terre Stregate, her family’s wine and olive-oil business in Guardia Sanframondi, Campania, alongside her brother, Carlo. A graduate in economics from LUISS, she has contributed to the company’s commercial development and international growth. Her work promotes the Sannio region and its distinctive grape varieties.",
     "companyBio": "Terre Stregate is a family wine and olive-oil producer in Guardia Sanframondi, in Campania’s Sannio area. The Iacobucci family traces its agricultural roots to 1898. Its range includes wines from Falanghina, Aglianico, Fiano and Greco, combining regional varieties with the family’s longstanding farming tradition.",
     "generalBio": "Filomena Iacobucci represents the Iacobucci family at Terre Stregate in Campania’s Sannio region. Working alongside her brother, Carlo, she supports the development of a business rooted in wine and olive oil, bringing its Falanghina and other regional wines to a wider audience.",
     "imagePath": "assets/producers/filomena-iacobucci.webp",
     "imageAlt": "Portrait of Filomena Iacobucci",
-    "sortOrder": 10,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 10,
+      "mentor": null,
+      "author": null,
+      "speaker": 12
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Entrepreneur and Executive, Terre Stregate"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "chiara-abbona",
@@ -227,16 +407,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/az-agr-abbona-chiara-abbona-bbb67043",
+    "email": "abbona@abbona.com",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "abbona@abbona.com",
     "personalBio": "Chiara Abbona is part of the family team behind Marziano Abbona in Dogliani, Piedmont. The youngest daughter of Marziano, she joined the business alongside her sister, Mara, continuing the values passed down by their grandfather, Celso. Her work supports the winery’s combination of regional tradition, experimentation and a closer relationship with wine lovers.",
     "companyBio": "Marziano Abbona is a family winery based in Dogliani in Piedmont’s Langhe region. Its identity is closely associated with Dolcetto, particularly Papà Celso, alongside wines from Nebbiolo, Barbera and other varieties. Marziano and his daughters carry forward a tradition of careful vineyard work while exploring new styles and welcoming visitors.",
     "generalBio": "Chiara Abbona works alongside her family at Marziano Abbona, the Dogliani winery known for Papà Celso and its broader range of Langhe wines. Together with her father and sister, Mara, she continues the family’s dedication to its vineyards while bringing a new generation’s perspective to the business.",
     "imagePath": "assets/producers/chiara-abbona.webp",
     "imageAlt": "Portrait of Chiara Abbona",
-    "sortOrder": 11,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 11,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "francesca-paladin",
@@ -248,16 +446,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/francesca-paladin-025031b4",
+    "email": "casa@casapaladin.it",
     "instagramHandle": "https://www.instagram.com/francesca.paladin/",
     "instagramUrl": "https://www.instagram.com/francesca.paladin/",
-    "email": "casa@casapaladin.it",
     "personalBio": "Francesca Paladin represents the third generation of Casa Paladin, her family’s wine group. Working alongside her cousins and other family members, she is involved in the development and international promotion of its estates. Her approach connects regional winemaking traditions with the group’s sustainability programme and a commitment to sharing its family heritage.",
     "companyBio": "Casa Paladin is a family wine group whose origins date to 1962. Its portfolio includes Paladin, Bosco del Merlo, Casa Lupo, Castello Bonomi and Castelvecchi, spanning Veneto, Friuli, Franciacorta and Tuscany. The group combines the distinct identities of its estates with shared work on viticulture, quality and sustainability.",
     "generalBio": "Francesca Paladin is part of the third generation guiding Casa Paladin, a family wine group with estates across several Italian regions. Through its diverse portfolio, she promotes the relationship between wine and place while supporting international growth and the family’s commitment to sustainability.",
     "imagePath": "assets/producers/francesca-paladin.webp",
     "imageAlt": "Portrait of Francesca Paladin",
-    "sortOrder": 12,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 12,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "maria-faretra",
@@ -269,16 +485,34 @@
       }
     ],
     "linkedInUrl": "https://uk.linkedin.com/in/maria-faretra-a5395723",
+    "email": "info@mariafaretra.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@mariafaretra.it",
     "personalBio": "Maria Faretra is a wine entrepreneur associated with her namesake winery in Orta Nova, in northern Puglia. She represents a female-led business committed to organic production and the preservation of its local heritage. Her work introduces the wines of Capitanata to international audiences, with particular attention to the region’s grape varieties and biodiversity.",
     "companyBio": "Maria Faretra Wines is a female-led producer based in Orta Nova in Puglia’s Capitanata region. The company focuses on limited-production organic wines, including Nero di Troia, Primitivo and Malbech. Its approach combines vineyard heritage with contemporary presentation and a commitment to biodiversity and reduced environmental impact.",
     "generalBio": "Maria Faretra represents her namesake wine business in northern Puglia, sharing the character of Capitanata through organic wines. Based in Orta Nova, the female-led producer works with Nero di Troia, Primitivo and Malbech, combining local heritage with a contemporary approach to wine and sustainability.",
     "imagePath": "assets/producers/maria-faretra.webp",
     "imageAlt": "Portrait of Maria Faretra",
-    "sortOrder": 13,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 13,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "natalie-oliveros",
@@ -290,16 +524,34 @@
       }
     ],
     "linkedInUrl": "https://www.linkedin.com/in/natalie-oliveros-87880345",
+    "email": "info@lafiorita.com",
     "instagramHandle": "https://www.instagram.com/natalie_lafiorita/",
     "instagramUrl": "https://www.instagram.com/natalie_lafiorita/",
-    "email": "info@lafiorita.com",
     "personalBio": "Natalie Oliveros is the American-born owner of La Fiorita in Montalcino, Tuscany. Raised with an Italian family heritage, she developed an early connection to wine through home winemaking. At La Fiorita, she works with the estate team to explore different expressions of Sangiovese, including the parcel-selected Brunello Fiore di NO and Ninfalia rosé.",
     "companyBio": "La Fiorita is a wine estate in Montalcino, Tuscany, owned by Natalie Oliveros. Its production centres on Sangiovese and the distinctive soils of its vineyards, with a portfolio including Brunello di Montalcino and the Fiore di NO selection. The estate also produces Ninfalia, a rosé fermented in concrete eggs.",
     "generalBio": "Natalie Oliveros owns La Fiorita, the Montalcino estate dedicated to expressing the diversity of Sangiovese. Drawing on her Italian family heritage, she works with the winery team on Brunello di Montalcino and wines such as Fiore di NO and Ninfalia, giving a personal direction to the estate’s production.",
     "imagePath": "assets/producers/natalie-oliveros.webp",
     "imageAlt": "Portrait of Natalie Oliveros",
-    "sortOrder": 14,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 14,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "annamaria-sorricchio-di-valforte",
@@ -311,16 +563,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/annamaria-sorricchio-di-valforte-61617213b",
+    "email": "info@baronedivalforte.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@baronedivalforte.it",
     "personalBio": "Annamaria Sorricchio di Valforte represents the next generation of her family’s Barone di Valforte estate in Abruzzo. With a background in law and further business education, she joined the family’s winegrowing and winemaking activities. Alongside her father, Guido, and uncle, Francesco, she helps carry forward the estate’s heritage and connection to the region.",
     "companyBio": "Barone di Valforte is a family wine estate in Abruzzo, between the Adriatic Sea and the Gran Sasso mountains. The property has belonged to the Sorricchio di Valforte family since the fourteenth century. Its wines include Montepulciano, Trebbiano and Cerasuolo d’Abruzzo, supported by sustainable farming and a commitment to preserving local identity.",
     "generalBio": "Annamaria Sorricchio di Valforte continues her family’s wine heritage at Barone di Valforte in Abruzzo. Working with her father and uncle, she contributes to an estate whose history stretches back centuries and whose production focuses on regional wines and respect for the surrounding environment.",
     "imagePath": "assets/producers/annamaria-sorricchio-di-valforte.webp",
     "imageAlt": "Portrait of Annamaria Sorricchio di Valforte",
-    "sortOrder": 15,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 15,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "elena-fucci",
@@ -332,16 +602,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/elena-fucci-55620979",
+    "email": "info@elenafuccivini.com",
     "instagramHandle": "https://www.instagram.com/elena.fucci/",
     "instagramUrl": "https://www.instagram.com/elena.fucci/",
-    "email": "info@elenafuccivini.com",
     "personalBio": "Elena Fucci is a winemaker and proprietor in Barile, Basilicata. In 2000, she chose to preserve her family’s vineyards rather than see them sold, establishing the winery that bears her name. Trained in viticulture and oenology at the University of Pisa, she is known for Titolo, her expression of Aglianico grown on the slopes of Mount Vulture.",
     "companyBio": "Azienda Agricola Elena Fucci was established in 2000 in Barile, Basilicata, around family vineyards in Contrada Solagna del Titolo. The estate focuses on Aglianico del Vulture and its volcanic growing environment. Its Titolo range expresses the character of these vineyards through different selections and approaches to ageing.",
     "generalBio": "Elena Fucci is the winemaker behind her namesake estate in Barile, Basilicata. Founded in 2000 to continue her family’s vineyard tradition, the winery is closely associated with Titolo and Aglianico del Vulture. Elena combines her technical training with a commitment to the distinctive landscape of Mount Vulture.",
     "imagePath": "assets/producers/elena-fucci.webp",
     "imageAlt": "Portrait of Elena Fucci",
-    "sortOrder": 16,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 16,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "chiara-soldati",
@@ -353,16 +641,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/chiara-soldati-lascolca",
+    "email": "contatti@soldatilascolca.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "contatti@soldatilascolca.it",
     "personalBio": "Chiara Soldati is the owner and CEO of La Scolca in Gavi, Piedmont, representing the fourth generation of her family’s wine business. She has led the winery since 1998, promoting its wines internationally and developing its hospitality offering. In 2022, she was awarded the title of Cavaliere del Lavoro for her contribution to Italian enterprise.",
     "companyBio": "La Scolca is a historic family winery in Gavi, Piedmont, with a winemaking heritage dating to 1919. Known for its Cortese-based Gavi wines, including Gavi dei Gavi Etichetta Nera, it also produces traditional-method sparkling wines. Under Chiara Soldati’s leadership, the estate combines international distribution with wine tourism.",
     "generalBio": "Chiara Soldati leads La Scolca, her family’s historic Gavi winery, as owner and CEO. A fourth-generation entrepreneur and Cavaliere del Lavoro, she promotes the estate’s Cortese wines and sparkling cuvées worldwide, continuing a family tradition that dates to 1919.",
     "imagePath": "assets/producers/chiara-soldati.webp",
     "imageAlt": "Portrait of Chiara Soldati",
-    "sortOrder": 17,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 17,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "francesca-mecchia",
@@ -374,16 +680,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/francescamecchia",
+    "email": "info@vignapetrussa.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@vignapetrussa.it",
     "personalBio": "Francesca Mecchia represents the third generation of women at Vigna Petrussa in Prepotto, Friuli-Venezia Giulia. Trained as an architect, she joined her mother, Hilde Petrussa, in the family winery, bringing a new perspective to its image and development. She continues a tradition begun by her grandmother, Giuseppina, with a particular attachment to Schioppettino and the local landscape.",
     "companyBio": "Vigna Petrussa is a family winery in Prepotto, in the Colli Orientali del Friuli, shaped by three generations of women. Led by Hilde Petrussa and Francesca Mecchia, it places particular emphasis on native grapes, including Schioppettino. Its vineyards grow on the area’s characteristic marl soils, known as ponca.",
     "generalBio": "Francesca Mecchia works alongside her mother, Hilde Petrussa, at Vigna Petrussa in Prepotto. Bringing her architectural background to the family business, she represents its third generation of women. The winery celebrates Friuli’s native varieties, especially Schioppettino, and the identity of its hillside vineyards.",
     "imagePath": "assets/producers/francesca-mecchia.webp",
     "imageAlt": "Portrait of Francesca Mecchia",
-    "sortOrder": 18,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 18,
+      "mentor": null,
+      "author": null,
+      "speaker": 2
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Owner, Vigna Petrussa"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "francesca-bardelli-nonino",
@@ -395,16 +719,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/francesca-bardelli-nonino-influencer-della-grappa",
+    "email": "export@nonino.it",
     "instagramHandle": "https://www.instagram.com/francesca.nonino/",
     "instagramUrl": "https://www.instagram.com/francesca.nonino/",
-    "email": "export@nonino.it",
     "personalBio": "Francesca Bardelli Nonino represents the sixth generation of the Nonino family in Friuli. With a background in business economics, she works in communication and international markets for the family distillery. Known as the “grappa influencer,” she uses digital storytelling to introduce younger audiences to grappa and explain the craft behind its production.",
     "companyBio": "Nonino Distillatori is a family spirits producer in Percoto, Friuli-Venezia Giulia, with a tradition dating to 1897. In 1973, Benito and Giannola Nonino pioneered the company’s Monovitigno grappa by distilling Picolit pomace separately. Its range includes grappa, grape distillates and Amaro Nonino, produced with an emphasis on artisanal distillation.",
     "generalBio": "Francesca Bardelli Nonino brings a sixth-generation perspective to Nonino Distillatori, her family’s historic Friulian spirits business. Through international work and digital communication, she shares the culture of grappa with new audiences, connecting contemporary storytelling with a distilling tradition established in 1897.",
     "imagePath": "assets/producers/francesca-bardelli-nonino.webp",
     "imageAlt": "Portrait of Francesca Bardelli Nonino",
-    "sortOrder": 19,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 19,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "barbara-galassi",
@@ -416,16 +758,34 @@
       }
     ],
     "linkedInUrl": "Not publicly verified",
+    "email": "info@cantinapaltrinieri.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@cantinapaltrinieri.it",
     "personalBio": "Barbara Galassi, co-owns Cantina Paltrinieri with her husband, Alberto. They began managing the family winery together in 1998, focusing on Lambrusco di Sorbara. Her work contributes to a family business whose identity centres on careful production and a strong attachment to its home in Sorbara.",
     "companyBio": "Cantina Paltrinieri is a family winery in Sorbara, near Modena, founded by Achille Paltrinieri in 1926. It specialises in Lambrusco di Sorbara and cultivates vineyards in the historic Cristo area between the Secchia and Panaro rivers. Alberto Paltrinieri and Barbara Galassi lead the business, with the next generation involved.",
     "generalBio": "Barbara Galassi co-owns Cantina Paltrinieri in Sorbara with her husband, Alberto. Since taking over in 1998, they have continued the winery’s focus on Lambrusco di Sorbara and its local vineyards, carrying forward a family tradition established in 1926.",
     "imagePath": "assets/producers/barbara-galassi.webp",
     "imageAlt": "Portrait of Barbara Galassi",
-    "sortOrder": 20,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 20,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "cecilia-paltrinieri",
@@ -437,16 +797,34 @@
       }
     ],
     "linkedInUrl": "Not publicly verified",
+    "email": "info@cantinapaltrinieri.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "info@cantinapaltrinieri.it",
     "personalBio": "Cecilia Paltrinieri is part of the next generation at her family’s Cantina Paltrinieri in Sorbara, near Modena. The daughter of Alberto and Barbara, she is responsible for hospitality at the winery. Through welcoming visitors and sharing the family’s story, she helps introduce its Lambrusco wines and local traditions to new audiences.",
     "companyBio": "Cantina Paltrinieri is a family producer of Lambrusco di Sorbara with roots dating to 1926. Based in the Cristo area of Sorbara, it is led by Alberto Paltrinieri and Barbara Galassi, with their children contributing to the business. The winery combines a focus on its local grape with visitor hospitality.",
     "generalBio": "Cecilia Paltrinieri oversees hospitality at Cantina Paltrinieri, her family’s Lambrusco winery in Sorbara. Representing a new generation alongside her parents, Alberto and Barbara, she welcomes visitors and shares the story of a wine business rooted in the Modena area since 1926.",
     "imagePath": "assets/producers/cecilia-paltrinieri.webp",
     "imageAlt": "Portrait of Cecilia Paltrinieri",
-    "sortOrder": 21,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 21,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "molly-matelski",
@@ -458,16 +836,34 @@
       }
     ],
     "linkedInUrl": "https://www.linkedin.com/in/molly-matelski-a481501b",
+    "email": "molly@EnjoyMMMM.com",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "molly@EnjoyMMMM.com",
     "personalBio": "Molly Matelski is a hospitality professional and entrepreneur who co-founded Mmmm...Enjoy. in Chicago in 2022. Drawing on her hospitality background and professional work connecting the international wine and food industry, she helped create a women-owned brand designed to make premium Italian wine more approachable, colorful and enjoyable.",
     "companyBio": "Mmmm...Enjoy. is a Chicago-based, women-owned wine brand launched in 2022. It offers premium Italian wines with an accessible, unpretentious identity and works with artists, musicians and other businesses to create community-focused experiences.",
     "generalBio": "Molly Matelski is a hospitality professional and co-founder of Mmmm...Enjoy., a Chicago-based, women-owned brand offering premium Italian wines through an approachable and colorful identity. Her broader work connects international wine, food and hospitality communities through programming, partnerships and events.",
     "imagePath": "assets/producers/molly-matelski.webp",
     "imageAlt": "Portrait of Molly Matelski",
-    "sortOrder": 22,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 22,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "chrishon-lampley",
@@ -483,16 +879,34 @@
       }
     ],
     "linkedInUrl": "https://www.linkedin.com/in/chrishon-lampley-a4543596",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "Chrishon Lampley is an entrepreneur, négociant and educator who founded Love Cork Screw after first building it as an accessible wine-focused blog. She later co-founded the Sip & Empower Foundation and its CLINK & SIP Festival, creating opportunities for diverse founders across wine, spirits, food and hospitality.",
     "companyBio": "Love Cork Screw is a nationally distributed wine portfolio founded by Chrishon Lampley. The brand grew from an accessible wine blog into a business with more than two million bottles sold and placement in over one thousand retail locations.",
     "generalBio": "Chrishon Lampley is the founder of Love Cork Screw and a co-founder of the Sip & Empower Foundation and CLINK & SIP Festival. Through her wine portfolio, education and community initiatives, she works to expand visibility and opportunity for diverse entrepreneurs in wine and hospitality.",
     "imagePath": "assets/producers/chrishon-lampley.webp",
     "imageAlt": "Portrait of Chrishon Lampley",
-    "sortOrder": 23,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 23,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "julie-geils",
@@ -504,16 +918,34 @@
       }
     ],
     "linkedInUrl": "https://www.linkedin.com/in/julie-geils-655676298",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "Julie Geils is the founder and owner of Bellissimo Chicago, a small-batch producer of Italian-inspired liqueurs. She launched the company with its signature limoncello and expanded its range to include arancello and coffee liqueur, growing distribution across multiple U.S. states.",
     "companyBio": "Bellissimo Chicago produces small-batch Italian-inspired liqueurs, including limoncello, arancello and coffee liqueur. The company has expanded from its original signature product into a broader range available through retail and hospitality locations.",
     "generalBio": "Julie Geils is the founder and owner of Bellissimo Chicago, where she produces small-batch, Italian-inspired liqueurs. Beginning with a signature limoncello, she expanded the company’s portfolio and distribution while retaining its focus on craft production.",
     "imagePath": "assets/producers/julie-geils.webp",
     "imageAlt": "Portrait of Julie Geils",
-    "sortOrder": 24,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 24,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "lydia-richards",
@@ -529,16 +961,34 @@
       }
     ],
     "linkedInUrl": "https://www.linkedin.com/in/lydia-richards/",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "Lydia Richards is a Panama-born wine professional, entrepreneur and industry advocate. A certified sommelier with WSET Level 3 credentials, she founded Vino Concierge in 2017 and co-founded Hispanics in Wine & Spirits to strengthen Latine representation through mentorship, advocacy and community-building.",
     "companyBio": "Hispanics in Wine & Spirits is a nonprofit organization dedicated to increasing Hispanic and Latine representation across the beverage and hospitality industries. Its work includes mentorship, advocacy, education and community programming.",
     "generalBio": "Lydia Richards is a Panama-born wine professional, educator and entrepreneur who founded Vino Concierge and co-founded Hispanics in Wine & Spirits. Her work makes wine education more accessible while supporting visibility, mentorship and professional opportunities for Black and Latine communities.",
     "imagePath": "assets/producers/lydia-richards.webp",
     "imageAlt": "Portrait of Lydia Richards",
-    "sortOrder": 25,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 25,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "joyce-dawkins",
@@ -554,16 +1004,34 @@
       }
     ],
     "linkedInUrl": "",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "Joyce Dawkins is the founder of S.H.E. Inc. and She ROCKS It, initiatives that celebrate, connect and empower women and entrepreneurs. She co-founded the Sip & Empower Foundation with Chrishon Lampley and helped create the CLINK & SIP Festival as a platform for diverse makers.",
     "companyBio": "She ROCKS It creates platforms and experiences that celebrate and empower women. The Sip & Empower Foundation is a Chicago nonprofit that supports diverse entrepreneurs in wine, spirits, food and hospitality, with CLINK & SIP serving as its signature annual fundraiser.",
     "generalBio": "Joyce Dawkins is the founder of S.H.E. Inc. and She ROCKS It and a co-founder of the Sip & Empower Foundation. Through community platforms and the CLINK & SIP Festival, she creates opportunities that connect and celebrate women, entrepreneurs and diverse makers.",
     "imagePath": "assets/producers/joyce-dawkins.webp",
     "imageAlt": "Portrait of Joyce Dawkins",
-    "sortOrder": 26,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 26,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "diva-moretti-polegato",
@@ -575,16 +1043,36 @@
       }
     ],
     "linkedInUrl": "https://uk.linkedin.com/in/diva-maddalena-moretti-polegato-1a1b31145",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "Diva Moretti Polegato is Vice President and a member of the Board of Directors of Villa Sandi, representing the fourth generation of her family’s wine business. After working as a brand ambassador and area manager across the United States, United Kingdom and Mexico, she now focuses on international growth and the winery’s positioning in strategic markets.",
     "companyBio": "Villa Sandi is a family-owned winery based in Veneto and housed in a seventeenth-century Palladian villa. The Moretti Polegato family has led the estate since 1975, developing an international portfolio centred on Prosecco alongside a commitment to sustainability, hospitality and wine tourism.",
     "generalBio": "Diva Moretti Polegato is Vice President of Villa Sandi and a fourth-generation member of the Moretti Polegato family. Building on international experience across the United States, United Kingdom and Mexico, she helps guide the historic Veneto winery’s global development and brand strategy.",
     "imagePath": "assets/producers/diva-moretti-polegato.webp",
     "imageAlt": "Portrait of Diva Moretti Polegato",
-    "sortOrder": 27,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 27,
+      "mentor": 1,
+      "author": null,
+      "speaker": 10
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Villa Sandi",
+      "author": "",
+      "speaker": "Vice President, Villa Sandi"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.villasandi.it/"
+    ]
   },
   {
     "id": "martina-paladin",
@@ -596,16 +1084,34 @@
       }
     ],
     "linkedInUrl": "https://it.linkedin.com/in/martina-paladin",
+    "email": "casa@casapaladin.it",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "casa@casapaladin.it",
     "personalBio": "Martina Paladin represents the third generation of Casa Paladin, the wine group founded by her grandfather, Valentino Paladin. Working alongside her cousin Francesca, she oversees international export and marketing activities, including markets in Asia, while contributing to the family’s sustainability and innovation work.",
     "companyBio": "Casa Paladin is a family wine group founded in 1962, bringing together estates across Veneto, Friuli, Lombardy and Tuscany. Its portfolio combines distinct regional identities with shared commitments to careful viticulture, sustainability and the long-term stewardship of a multigenerational family business.",
     "generalBio": "Martina Paladin is a third-generation member of Casa Paladin and works across international export and marketing for the family’s estates. Alongside her cousin Francesca, she brings the group’s regional wines and sustainability commitments to global markets.",
     "imagePath": "assets/producers/martina-paladin.webp",
     "imageAlt": "Portrait of Martina Paladin",
-    "sortOrder": 28,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 28,
+      "mentor": 9,
+      "author": null,
+      "speaker": 15
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Casa Paladin",
+      "author": "",
+      "speaker": "Export Manager, Casa Paladin – Bosco del Merlo"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "karla-correa",
@@ -621,37 +1127,73 @@
       }
     ],
     "linkedInUrl": "https://mx.linkedin.com/in/karla-correa-bedolla-35426458",
+    "email": "karla@vinoysefue.mx",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "karla@vinoysefue.mx",
     "personalBio": "Karla Correa is a sommelier, commercial director and partner at the wine importer and distributor Vino y Se Fue. She also co-created Piscis, a limited-production Mexican white wine project, contributing her commercial expertise to a collaboration built around an approachable wine for sharing with food and friends.",
     "companyBio": "Piscis is a Mexican white wine project created by Karla Correa, Israel González and Emiliano Pérez Salas, with winemaking by Agostina Astegiano. Vino y Se Fue is a Mexico City importer and distributor whose activities include wine importation, distribution and production.",
     "generalBio": "Karla Correa is a sommelier and commercial director and partner at Vino y Se Fue. She also co-created Piscis, bringing her commercial experience to a collaborative Mexican wine project conceived as an approachable bottle for social occasions.",
     "imagePath": "assets/producers/karla-correa.webp",
     "imageAlt": "Portrait of Karla Correa",
-    "sortOrder": 29,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 29,
+      "mentor": null,
+      "author": null,
+      "speaker": 9
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Commercial Director, Vino y Se Fue and Vino Piscis"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "cristina-pino-villar",
-    "displayName": "Dr. Cristina Piño Villar",
+    "displayName": "Dr. Cristina Pino Villar",
     "companies": [
       {
-        "name": "Piño Villar",
+        "name": "Pino Villar Enología",
         "url": ""
       }
     ],
     "linkedInUrl": "",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
-    "personalBio": "Dr. Cristina Piño Villar is a Spanish-trained winemaker active in Mexico’s wine industry. Her technical background includes research into vineyard irrigation and grape phenolic maturity, and she has held senior winemaking roles in Baja California, including at Monte Xanic and Bodegas de Santo Tomás.",
+    "personalBio": "Dr. Cristina Pino Villar is a Spanish-trained winemaker active in Mexico’s wine industry. Her technical background includes research into vineyard irrigation and grape phenolic maturity, and she has held senior winemaking roles in Baja California, including at Monte Xanic and Bodegas de Santo Tomás.",
     "companyBio": "",
-    "generalBio": "Dr. Cristina Piño Villar is a winemaker with an academic and technical background in viticulture and oenology. Working in Mexico’s wine sector, she has contributed to winemaking in Baja California and participated in national and international technical work related to wine production.",
+    "generalBio": "Dr. Cristina Pino Villar is a winemaker with an academic and technical background in viticulture and oenology. Working in Mexico’s wine sector, she has contributed to winemaking in Baja California and participated in national and international technical work related to wine production.",
     "imagePath": "assets/producers/cristina-pino-villar.webp",
-    "imageAlt": "Portrait of Dr. Cristina Piño Villar",
-    "sortOrder": 30,
-    "published": true
+    "imageAlt": "Portrait of Dr. Cristina Pino Villar",
+    "published": true,
+    "memberships": {
+      "producer": 30,
+      "mentor": 2,
+      "author": null,
+      "speaker": 14
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Pino Villar Enología",
+      "author": "",
+      "speaker": "Founder and Winemaker, Pino Villar Enología"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "isabella-paoloni",
@@ -663,16 +1205,34 @@
       }
     ],
     "linkedInUrl": "",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "",
     "companyBio": "",
     "generalBio": "Isabella Paoloni is Commercial Manager at Villa Montefiori / Vinos Paoloni, a family-owned winery founded in 1997 in Mexico’s Valle de Guadalupe. She leads new-market development, commercial expansion, and distribution for Omaggio, one of the company’s principal wine lines. With a background in integrative clinical psychology, she seeks to connect the world of wine with gastronomy, culture, and sensory experiences, preserving her family’s legacy while developing new ways to bring wine closer to consumers.",
     "imagePath": "assets/producers/isabella-paoloni.webp",
     "imageAlt": "Portrait of Isabella Paoloni",
-    "sortOrder": 31,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 31,
+      "mentor": null,
+      "author": null,
+      "speaker": 16
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Commercial Manager, Villa Montefiori / Vinos Paoloni"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "diana-paoloni",
@@ -684,16 +1244,34 @@
       }
     ],
     "linkedInUrl": "",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "Diana Paoloni is a winemaker associated with Vinos Paoloni and Villa Montefiori in Valle de Guadalupe. She is the daughter of founder Paolo Paoloni, who brought his Italian viticultural background to Mexico and established the family estate in Baja California.",
     "companyBio": "Vinos Paoloni is produced at Villa Montefiori in Valle de Guadalupe. Founded by Italian agronomist and oenologist Paolo Paoloni, the estate works with Italian and French grape varieties and combines an Italian winemaking heritage with Baja California’s growing conditions.",
     "generalBio": "Diana Paoloni is a winemaker with Vinos Paoloni at her family’s Villa Montefiori estate in Valle de Guadalupe. As the daughter of founder Paolo Paoloni, she represents the next generation of a project that brings Italian winemaking traditions into the landscape of Baja California.",
     "imagePath": "",
     "imageAlt": "",
-    "sortOrder": 32,
-    "published": false
+    "published": false,
+    "memberships": {
+      "producer": 32,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
   },
   {
     "id": "marcela-landgrave",
@@ -705,15 +1283,627 @@
       }
     ],
     "linkedInUrl": "https://mx.linkedin.com/in/marce-landgrave",
+    "email": "",
     "instagramHandle": "",
     "instagramUrl": "",
-    "email": "",
     "personalBio": "",
     "companyBio": "",
     "generalBio": "Marcela Landgrave is a brand and business strategist, certified sommelier, and specialist in gastronomic design, with experience across the hospitality, luxury, tourism, and premium beverage sectors. She has developed brand-positioning strategies and gastronomic and cultural experiences for private and corporate clients. Her projects include creating the identity of Tequila Las Mañanitas, a brand awarded gold medals at WTA Latam and Virtus 2026.",
     "imagePath": "assets/producers/marcela-landgrave.webp",
     "imageAlt": "Portrait of Marcela Landgrave",
-    "sortOrder": 33,
-    "published": true
+    "published": true,
+    "memberships": {
+      "producer": 33,
+      "mentor": null,
+      "author": null,
+      "speaker": 11
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Brand and Business Strategist | Certified Sommelier"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
+  },
+  {
+    "id": "roberta-corra",
+    "displayName": "Roberta Corrà",
+    "companies": [
+      {
+        "name": "Frederick Wildman & Sons",
+        "url": "https://www.frederickwildman.com/"
+      },
+      {
+        "name": "Gruppo Italiano Vini",
+        "url": "https://www.gruppoitalianovini.it/"
+      }
+    ],
+    "linkedInUrl": "https://it.linkedin.com/in/roberta-corr%C3%A0-8986202a",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Roberta Corrà is Managing Director of Gruppo Italiano Vini and CEO of Frederick Wildman & Sons. She joined GIV in 2012 as Human Resources Director, became Chief Operating Officer in 2014 and Managing Director in 2015. Trained in law and company organization, she also serves as President of Italia del Vino Consorzio.",
+    "imagePath": "assets/producers/roberta-corra.webp",
+    "imageAlt": "Portrait of Roberta Corrà",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": 1
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "CEO, Frederick Wildman & Sons; Managing Director, GIV"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.leadersmag.com/issues/2025.2_Apr/WSL/LEADERS_Roberta_Corra_Gruppo_Italiano_Vini.html",
+      "https://www.consorzioitaliadelvino.it/en/management/"
+    ]
+  },
+  {
+    "id": "emma-hodges",
+    "displayName": "Emma Hodges",
+    "companies": [
+      {
+        "name": "Drinks United",
+        "url": "https://www.drinksunited.co.uk/about-us"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "https://www.instagram.com/emmaswinetime/",
+    "instagramUrl": "https://www.instagram.com/emmaswinetime/",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Emma Hodges is a UK-based accessibility and inclusion consultant whose work connects healthcare expertise with the drinks industry. She created the “7 Stems of Inclusion” framework and serves on the Drinks United Advisory Council, supporting more accessible and inclusive hospitality and wine experiences.",
+    "imagePath": "assets/producers/emma-hodges.webp",
+    "imageAlt": "Portrait of Emma Hodges",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": 3
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Advisory Council Member, Drinks United"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.drinksunited.co.uk/about-us",
+      "https://winetravelawards.com/nominee/emma-hodges/"
+    ]
+  },
+  {
+    "id": "christine-barkey",
+    "displayName": "Christine Barkey",
+    "companies": [
+      {
+        "name": "C&C Group",
+        "url": "https://candcgroupplc.com/"
+      }
+    ],
+    "linkedInUrl": "https://uk.linkedin.com/in/christinembarkey",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Christine Barkey is a Wine Buyer at C&C Group, responsible for French wine categories outside Champagne, Bordeaux and Provence. She has more than eleven years of experience across the on-trade and off-trade, including buying roles covering France, Spain, Italy, Portugal, Eastern Europe and the Southern Mediterranean.",
+    "imagePath": "assets/producers/christine-barkey.webp",
+    "imageAlt": "Portrait of Christine Barkey",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": 4
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Wine Buyer, C&C Group"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://candcgroupplc.com/news/welcoming-new-additions-to-our-wine-buying-team/"
+    ]
+  },
+  {
+    "id": "bibiana-parra",
+    "displayName": "Bibiana Parra",
+    "companies": [
+      {
+        "name": "Tomemos Vino",
+        "url": ""
+      },
+      {
+        "name": "Mujeres in Taninos",
+        "url": ""
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "https://www.instagram.com/bibisparra/",
+    "instagramUrl": "https://www.instagram.com/bibisparra/",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Bibiana Parra is an entrepreneur and wine specialist with more than 24 years of industry experience focused on marketing, brand development and commercialization. She co-founded Tomemos Vino and Mujeres in Taninos and works to promote Mexican wine, connect professionals and support the growth of women across the sector.",
+    "imagePath": "assets/producers/bibiana-parra.webp",
+    "imageAlt": "Portrait of Bibiana Parra",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 6,
+      "author": null,
+      "speaker": 5
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Tomemos Vino",
+      "author": "",
+      "speaker": "Co-founder, Tomemos Vino and Mujeres in Taninos"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.timeoutmexico.mx/ciudad-de-mexico/vida-nocturna/entrevista-con-bibiana-parra-cofundadora-mujeres-in-taninos"
+    ]
+  },
+  {
+    "id": "paz-austin",
+    "displayName": "Paz Austin",
+    "companies": [
+      {
+        "name": "PAZ AUSTIN W&S CONSULTANT",
+        "url": ""
+      },
+      {
+        "name": "Mujeres in Taninos",
+        "url": ""
+      }
+    ],
+    "linkedInUrl": "https://es.linkedin.com/in/paz-austin-qui%C3%B1ones-267b58147",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Paz Austin is General Director of PAZ AUSTIN W&S CONSULTANT, specializing in marketing, communications and business development for the wine industry. With more than ten years of experience, she focuses on leadership, entrepreneurship and wine experiences while advancing female leadership, innovation and professional collaboration in Mexico’s wine sector.",
+    "imagePath": "assets/producers/paz-austin.webp",
+    "imageAlt": "Portrait of Paz Austin",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 7,
+      "author": null,
+      "speaker": 6
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Mujeres in Taninos",
+      "author": "",
+      "speaker": "General Director, PAZ AUSTIN W&S CONSULTANT"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.vinetur.com/2026032097884/el-trabajo-mas-arduo-y-fundamental-del-campo-mexicano-recae-mayoritariamente-en-manos-femeninas.html"
+    ]
+  },
+  {
+    "id": "claudia-ramirez-del-palacio",
+    "displayName": "Claudia Ramírez del Palacio",
+    "companies": [
+      {
+        "name": "CANIRAC",
+        "url": "https://portal.canirac.org.mx/"
+      }
+    ],
+    "linkedInUrl": "https://mx.linkedin.com/in/claudia-ramirez-del-palacio-15a5522b6",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Claudia Ramírez del Palacio is Executive President of CANIRAC, where she leads representation and development for Mexico’s restaurant sector. A Food Industries Engineer with graduate studies in marketing and administration, she has worked across the public and private sectors, including roles with PepsiCo, Mars México and Qualtia Alimentos. Her work centers on strategic alliances, economic development and industry professionalization.",
+    "imagePath": "assets/producers/claudia-ramirez-del-palacio.webp",
+    "imageAlt": "Portrait of Claudia Ramírez del Palacio",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": 7
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": "Executive President, CANIRAC"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://portal.canirac.org.mx/nuestro-equipo-2/"
+    ]
+  },
+  {
+    "id": "claudia-chamberlain",
+    "displayName": "Claudia Chamberlain",
+    "companies": [
+      {
+        "name": "Berry Bros. & Rudd",
+        "url": "https://www.bbr.com/about"
+      },
+      {
+        "name": "Capital Wine School",
+        "url": "https://capitalwineschool.com/"
+      }
+    ],
+    "linkedInUrl": "https://www.linkedin.com/in/cqchamberlain",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Claudia Chamberlain is Director of Berry Bros. & Rudd in the United States and a WSET educator at Capital Wine School. Her career spans sales, brand development and commercial strategy with E&J Gallo, Heaven Hill and Jackson Family Wines. She holds the WSET Diploma in Wines and the Advanced Sommelier credential and is pursuing the Master Sommelier and Master of Wine qualifications.",
+    "imagePath": "assets/producers/claudia-chamberlain.webp",
+    "imageAlt": "Portrait of Claudia Chamberlain",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 4,
+      "author": null,
+      "speaker": 8
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Berry Bros. & Rudd",
+      "author": "",
+      "speaker": "Director, Berry Bros. & Rudd USA"
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.bbr.com/about"
+    ]
+  },
+  {
+    "id": "lucia-fragoso",
+    "displayName": "Lucia Fragoso",
+    "companies": [
+      {
+        "name": "The Wine Vibe",
+        "url": "https://thewinevibe.com/"
+      },
+      {
+        "name": "Madison Grill Hospitality Group",
+        "url": ""
+      }
+    ],
+    "linkedInUrl": "https://mx.linkedin.com/in/luciafragosocota/en",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Lucia Fragoso is a sommelier, hospitality professional and founder of The Wine Vibe, an online wine education and food-and-beverage consulting platform. She is also a partner in Madison Grill Hospitality Group and brings experience in restaurant openings, operations and service training.",
+    "imagePath": "assets/producers/lucia-fragoso.webp",
+    "imageAlt": "Portrait of Lucia Fragoso",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 3,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "The Wine Vibe; Madison Grill Hospitality Group",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://cancun.anahuac.mx/blog/la-escuela-internacional-de-hoteler%C3%ADa-realiza-webinar-titulado-una-cata-de-vinos-dise%C3%B1ada-para-pap%C3%A1s"
+    ]
+  },
+  {
+    "id": "brenda-baltierra",
+    "displayName": "Brenda Baltierra",
+    "companies": [],
+    "linkedInUrl": "https://mx.linkedin.com/in/brenda-baltierra-77bb17b3",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Brenda Baltierra is a Mexican wine consultant and communicator with more than twenty years of experience. A certified sommelier with WSET Level 2, she works from Querétaro across education, consulting and wine communication and received the 2026 VINOINFLUENCERS World Award in the Wine Consultant category.",
+    "imagePath": "assets/producers/brenda-baltierra.webp",
+    "imageAlt": "Portrait of Brenda Baltierra",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 5,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Brenda Baltierra",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.vinetur.com/es/20261007108495/brenda-baltierra-ganadora-del-premio-vinoinfluencers-world-awards-2026-en-la-categoria-wine-consultant.html"
+    ]
+  },
+  {
+    "id": "carolina-martinez-hobart",
+    "displayName": "Carolina Martínez Hobart",
+    "companies": [
+      {
+        "name": "The Somm Teller",
+        "url": "https://mx.linkedin.com/company/the-somm-teller"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Carolina Martínez Hobart is a Mexican sommelier and founder of The Somm Teller. Her career in food, beverage and hospitality in Quintana Roo includes wine education, consulting, writing and guest sommelier work. She completed WSET Level 3 studies through Napa Valley Wine Academy and has contributed to wine programs and events across the region.",
+    "imagePath": "assets/producers/carolina-martinez-hobart.webp",
+    "imageAlt": "Portrait of Carolina Martínez Hobart",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 8,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "The Somm Teller",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://gourmetdemexico.com.mx/bebidas/carolina-martinez/",
+      "https://www.proyectobrujula.com/carolina-martinez-hobart/"
+    ]
+  },
+  {
+    "id": "rafaella-de-la-vega",
+    "displayName": "Rafaella de la Vega",
+    "companies": [
+      {
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com/"
+      }
+    ],
+    "linkedInUrl": "https://www.linkedin.com/in/rafaella-de-la-vega-210143104",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Rafaella de la Vega is Senior Manager for Business Development and Partnerships at MICHELIN North America. Her work brings together hospitality, partnerships and the MICHELIN Guide’s engagement with culinary communities and destination partners.",
+    "imagePath": "assets/producers/rafaella-de-la-vega.webp",
+    "imageAlt": "Portrait of Rafaella de la Vega",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 10,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "MICHELIN",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.excelsior.com.mx/espectaculos/jalisco-no-raja-y-llena-estrellas-guia-michelin-mexico-2026"
+    ]
+  },
+  {
+    "id": "agostina-astegiano",
+    "displayName": "Agostina Astegiano",
+    "companies": [
+      {
+        "name": "Mujeres in Taninos",
+        "url": ""
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Agostina Astegiano is an Argentine winemaker educated at Don Bosco who has completed harvests in several countries and now works across Mexican wine regions. She consults for wine projects, created Wines of Sins and co-founded Mujeres in Taninos to strengthen professional connections and visibility for women in wine.",
+    "imagePath": "assets/producers/agostina-astegiano.webp",
+    "imageAlt": "Portrait of Agostina Astegiano",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": 11,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "Mujeres in Taninos",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://liderlife.liderempresarial.com/agostina-astegiano-vino-con-acento-re-femenino/",
+      "https://foodandwineespanol.com/perfiles/agostina-astegiano-embajadora-de-la-vid/"
+    ]
+  },
+  {
+    "id": "shelley-lindgren",
+    "displayName": "Shelley Lindgren",
+    "companies": [
+      {
+        "name": "A16",
+        "url": "https://www.a16pizza.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Shelley Lindgren is the wine director and owner of A16 and a leading advocate for the wines of Southern Italy. Her work has received recognition from the James Beard Foundation and the Slow Wine Fair, and she was named a Cavaliere dell’Ordine della Stella d’Italia. She co-authored “Italian Wine: The History, Regions, and Grapes of an Iconic Wine Country” with Kate Leahy.",
+    "imagePath": "assets/producers/shelley-lindgren.webp",
+    "imageAlt": "Portrait of Shelley Lindgren",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": 1,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "Italian Wine: The History, Regions, and Grapes of an Iconic Wine Country",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "Featured author · 2023",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/616722/italian-wine-by-shelley-lindgren-and-kate-leahy/"
+    ]
+  },
+  {
+    "id": "silvia-baldini",
+    "displayName": "Silvia Baldini",
+    "companies": [
+      {
+        "name": "Silvia Baldini",
+        "url": "https://www.silviabaldini.com/"
+      }
+    ],
+    "linkedInUrl": "https://www.linkedin.com/in/silviabaldini",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Silvia Baldini is an Italian-born chef, author and culinary entrepreneur. A Chopped champion and former advertising art director, she founded Strawberry & Sage and Secret Ingredient Girls and works across food education, media and entrepreneurship. She contributed to “Les Dames d’Escoffier New York Cookbook: Stirring the Pot.”",
+    "imagePath": "assets/producers/silvia-baldini.webp",
+    "imageAlt": "Portrait of Silvia Baldini",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": 2,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "Les Dames d’Escoffier New York Cookbook: Stirring the Pot",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "Featured author · 2024",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.silviabaldini.com/",
+      "https://appetitomagazine.com/features/an-interview-with-chef-silvia-baldini"
+    ]
   }
 ]
