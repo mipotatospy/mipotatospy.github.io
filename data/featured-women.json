@@ -1401,47 +1401,6 @@
     ]
   },
   {
-    "id": "christine-barkey",
-    "displayName": "Christine Barkey",
-    "companies": [
-      {
-        "name": "C&C Group",
-        "url": "https://candcgroupplc.com/"
-      }
-    ],
-    "linkedInUrl": "https://uk.linkedin.com/in/christinembarkey",
-    "email": "",
-    "instagramHandle": "",
-    "instagramUrl": "",
-    "personalBio": "",
-    "companyBio": "",
-    "generalBio": "Christine Barkey is a Wine Buyer at C&C Group, responsible for French wine categories outside Champagne, Bordeaux and Provence. She has more than eleven years of experience across the on-trade and off-trade, including buying roles covering France, Spain, Italy, Portugal, Eastern Europe and the Southern Mediterranean.",
-    "imagePath": "assets/producers/christine-barkey.webp",
-    "imageAlt": "Portrait of Christine Barkey",
-    "published": true,
-    "memberships": {
-      "producer": null,
-      "mentor": null,
-      "author": null,
-      "speaker": 4
-    },
-    "subtitles": {
-      "producer": "",
-      "mentor": "",
-      "author": "",
-      "speaker": "Wine Buyer, C&C Group"
-    },
-    "notes": {
-      "producer": "",
-      "mentor": "",
-      "author": "",
-      "speaker": ""
-    },
-    "sources": [
-      "https://candcgroupplc.com/news/welcoming-new-additions-to-our-wine-buying-team/"
-    ]
-  },
-  {
     "id": "bibiana-parra",
     "displayName": "Bibiana Parra",
     "companies": [
@@ -1904,6 +1863,577 @@
     "sources": [
       "https://www.silviabaldini.com/",
       "https://appetitomagazine.com/features/an-interview-with-chef-silvia-baldini"
+    ]
+  },
+  {
+    "id": "lilla-oconnor",
+    "displayName": "Lilla O’Connor",
+    "companies": [
+      {
+        "name": "Lilla O’Connor Consulting",
+        "url": "https://www.lillaoconnor.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Lilla O’Connor is a wine writer, communicator and independent marketing consultant with more than a decade of industry experience. Originally from Hungary and based in the United Kingdom, she has championed Hungarian wine, contributed to JancisRobinson.com and Decanter, supported the launch of the Académie du Vin Library and served as an ambassador for The Old Vine Conference.",
+    "imagePath": "assets/producers/lilla-oconnor.webp",
+    "imageAlt": "Portrait of Lilla O’Connor",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.lillaoconnor.com/about",
+      "https://www.decanter.com/author/lilla-oconnor/"
+    ]
+  },
+  {
+    "id": "maxy-phuong",
+    "displayName": "Maxy Phuong",
+    "companies": [
+      {
+        "name": "Ngonista",
+        "url": "https://phuongmaxy.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Maxy Phuong is a Vietnamese wine storyteller and founder of Ngonista, a wine and dining platform connecting younger Vietnamese audiences with the people, culture and craftsmanship behind wine. She began working in wine marketing in 2014 and serves on the board of the Vietnam Sommelier Association.",
+    "imagePath": "assets/producers/maxy-phuong.webp",
+    "imageAlt": "Portrait of Maxy Phuong",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://phuongmaxy.com/about-me/"
+    ]
+  },
+  {
+    "id": "valeria-robecco",
+    "displayName": "Valeria Robecco",
+    "companies": [
+      {
+        "name": "United Nations Correspondents Association",
+        "url": ""
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Valeria Robecco is an Italian journalist based in New York who has covered the United Nations since 2011, with a focus on United States politics and international affairs, for ANSA and Il Giornale. She has served as President of the United Nations Correspondents Association and writes about Italian gastronomy and American food culture.",
+    "imagePath": "assets/producers/valeria-robecco.webp",
+    "imageAlt": "Portrait of Valeria Robecco",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
+  },
+  {
+    "id": "gloria-paulina-velez-de-alba",
+    "displayName": "Gloria Paulina Velez de Alba",
+    "companies": [
+      {
+        "name": "Acento Culinaria",
+        "url": ""
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Gloria Paulina Velez de Alba is the founder of Acento Culinaria, an importer and distributor specializing in Mexican wines and gourmet products. With wine training spanning Burgundy, Barcelona, California and Mexico City, and gastronomy studies at Le Cordon Bleu, she has led wine companies, written books and articles, served on editorial boards and judged major international restaurant competitions.",
+    "imagePath": "assets/producers/gloria-paulina-velez-de-alba.webp",
+    "imageAlt": "Portrait of Gloria Paulina Velez de Alba",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
+  },
+  {
+    "id": "lauren-buzzeo",
+    "displayName": "Lauren Buzzeo",
+    "companies": [
+      {
+        "name": "Full Pour",
+        "url": "https://www.fullpour.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Lauren Buzzeo is Editor and Publisher of Full Pour, an independent drinks magazine centered on inclusive beverage culture. She brings more than two decades of publishing and drinks-media experience, including over fifteen years at Wine Enthusiast, where she served as Executive Editor.",
+    "imagePath": "assets/producers/lauren-buzzeo.webp",
+    "imageAlt": "Portrait of Lauren Buzzeo",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.fullpour.com/"
+    ]
+  },
+  {
+    "id": "michelle-durpetti",
+    "displayName": "Michelle Durpetti",
+    "companies": [
+      {
+        "name": "Michelle Durpetti Events",
+        "url": "https://durpettievents.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Michelle Durpetti is the founder and creative director of Michelle Durpetti Events and a managing partner of Gene & Georgetti, Chicago’s historic Tuscan steakhouse. Her work spans luxury event production, hospitality and civic leadership. In 2025, she received the Order of the Star of Italy for her advocacy of Italian culture abroad.",
+    "imagePath": "assets/producers/michelle-durpetti.webp",
+    "imageAlt": "Portrait of Michelle Durpetti",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://durpettievents.com/",
+      "https://geneandgeorgetti.com/"
+    ]
+  },
+  {
+    "id": "erica-di-giovancarlo",
+    "displayName": "Erica Di Giovancarlo",
+    "companies": [
+      {
+        "name": "Italian Trade Agency",
+        "url": "https://www.ice.it/en/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Erica Di Giovancarlo is the Italian Trade Commissioner to the United States and Director of the Italian Trade Agency in New York. She leads initiatives promoting Italian exports and commercial partnerships across sectors including food, wine, fashion, design and lifestyle.",
+    "imagePath": "assets/producers/erica-di-giovancarlo.webp",
+    "imageAlt": "Portrait of Erica Di Giovancarlo",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.ice.it/en/"
+    ]
+  },
+  {
+    "id": "silvia-raffa",
+    "displayName": "Silvia Raffa",
+    "companies": [
+      {
+        "name": "Italian American Chamber of Commerce Midwest",
+        "url": "https://www.iacc-chicago.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Silvia Raffa is Managing Director of the Italian American Chamber of Commerce Midwest. A multilingual executive with more than fifteen years of experience in international trade development, business strategy and institutional relations, she leads cross-border initiatives connecting Italian industries with North American partners.",
+    "imagePath": "assets/producers/silvia-raffa.webp",
+    "imageAlt": "Portrait of Silvia Raffa",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.iacc-chicago.com/"
+    ]
+  },
+  {
+    "id": "joanna-sciarrino",
+    "displayName": "Joanna Sciarrino",
+    "companies": [
+      {
+        "name": "VinePair",
+        "url": "https://vinepair.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Joanna Sciarrino is Editor in Chief of VinePair and a co-host of the VinePair Podcast. Her editorial career includes previous roles as Executive Editor at Food52, Managing Editor at Lucky Peach and Assistant Editor at Bon Appétit.",
+    "imagePath": "assets/producers/joanna-sciarrino.webp",
+    "imageAlt": "Portrait of Joanna Sciarrino",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://vinepair.com/author/joannas/"
+    ]
+  },
+  {
+    "id": "patty-hines",
+    "displayName": "Patty Hines",
+    "companies": [
+      {
+        "name": "Whole Foods Market",
+        "url": "https://www.wholefoodsmarket.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Patty Hines is a wine retail professional whose career at Whole Foods Market has included senior category and purchasing responsibilities. At the 2024 Women in Wine & Spirits Roundtable, she participated as Global Senior Category Merchant for Wine.",
+    "imagePath": "assets/producers/patty-hines.webp",
+    "imageAlt": "Portrait of Patty Hines",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": []
+  },
+  {
+    "id": "korinne-munson",
+    "displayName": "Korinne Munson",
+    "companies": [
+      {
+        "name": "Winebow Imports",
+        "url": "https://www.winebow.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Korinne Munson is Senior Director of Public Relations at Winebow Imports and a leader of the Women in Wine Leadership Symposium, a forum focused on the experiences, opportunities and challenges women encounter across the wine industry.",
+    "imagePath": "assets/producers/korinne-munson.webp",
+    "imageAlt": "Portrait of Korinne Munson",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.womenwineleaders.com/contact",
+      "https://www.womenwineleaders.com/about"
+    ]
+  },
+  {
+    "id": "rachael-lowe",
+    "displayName": "Rachael Lowe",
+    "companies": [
+      {
+        "name": "Levy",
+        "url": "https://www.levyrestaurants.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Rachael Lowe is National Director of Beverage for Levy, overseeing beverage strategy across restaurants and premium sports and entertainment venues. An Advanced Sommelier, she has led nationally recognized wine programs and received honors including Food & Wine Sommelier of the Year and the Jean Banchet Award for Top Sommelier in Chicago.",
+    "imagePath": "assets/producers/rachael-lowe.webp",
+    "imageAlt": "Portrait of Rachael Lowe",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.tastings.com/About/Panelists/Rachael-Lowe.aspx"
+    ]
+  },
+  {
+    "id": "sarah-pierre",
+    "displayName": "Sarah Pierre",
+    "companies": [
+      {
+        "name": "3 Parks Wine Shop",
+        "url": "https://3parkswine.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Sarah Pierre is the owner of 3 Parks Wine Shop in Atlanta, where she has built a community-focused destination for approachable wine education, tastings and independent producers. Her career began in hospitality and restaurant management before she took ownership of the shop in 2013.",
+    "imagePath": "assets/producers/sarah-pierre.webp",
+    "imageAlt": "Portrait of Sarah Pierre",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://atlanta.eater.com/2015/7/1/8876993/3-parks-wine-shop-sarah-pierre-interview"
+    ]
+  },
+  {
+    "id": "elisabetta-nonino",
+    "displayName": "Elisabetta Nonino",
+    "companies": [
+      {
+        "name": "Nonino Distillatori",
+        "url": "https://www.grappanonino.it/en/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Elisabetta Nonino is part of the family leadership of Nonino Distillatori, the historic Friulian distillery known for transforming the international perception of grappa. Together with her sisters Cristina and Antonella, she represents the fifth generation of the Nonino family and contributes to the company’s global development and cultural initiatives.",
+    "imagePath": "assets/producers/elisabetta-nonino.webp",
+    "imageAlt": "Portrait of Elisabetta Nonino",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": null,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.grappanonino.it/en/"
     ]
   }
 ]
