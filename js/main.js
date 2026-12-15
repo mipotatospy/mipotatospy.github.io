@@ -614,21 +614,175 @@ function initNetworkMenus(){
   });
 }
 
+function reorderFeaturedWomenLinks(){
+  const order = ['/producers/', '/speakers/', '/mentors/', '/authors/'];
+  document.querySelectorAll('.nav-dropdown__menu, .mobile-network__links').forEach((container) => {
+    const links = [...container.querySelectorAll('a')];
+    if (!links.some(link => order.some(path => new URL(link.href, window.location.href).pathname.includes(path)))) return;
+    order.forEach((path) => {
+      const link = links.find(item => new URL(item.href, window.location.href).pathname.includes(path));
+      if (link) container.appendChild(link);
+    });
+  });
+}
+
 function initMobileMenu(){
   const header = document.getElementById('siteNav');
   const btn = document.querySelector('.nav-burger');
   const menu = document.getElementById('mobileMenu');
   if(!header || !btn || !menu) return;
 
-  const links = [...menu.querySelectorAll('a')];
-  const focusables = [...menu.querySelectorAll('a, summary')];
+  const network = menu.querySelector('.mobile-network');
+  const networkSummary = network?.querySelector('.mobile-network__summary');
+  const networkLinks = network ? [...network.querySelectorAll('.mobile-link--sub')] : [];
+  const languagePicker = menu.querySelector('.language-picker--mobile');
+  const languageLinks = languagePicker ? [...languagePicker.querySelectorAll('a')] : [];
+  const labels = document.documentElement.lang === 'es-MX'
+    ? { back: 'Volver', featured: 'Mujeres destacadas', language: 'Idioma' }
+    : document.documentElement.lang === 'it'
+      ? { back: 'Indietro', featured: 'Donne in primo piano', language: 'Lingua' }
+      : document.documentElement.lang === 'vi'
+        ? { back: 'Quay lại', featured: 'Phụ nữ nổi bật', language: 'Ngôn ngữ' }
+        : { back: 'Back', featured: 'Featured Women', language: 'Language' };
+  let mainPanel = null;
+  let featuredPanel = null;
+  let languagePanel = null;
+  let featuredTrigger = null;
+  let languageTrigger = null;
   let previouslyFocused = null;
 
-  links.forEach((link) => {
+  [...menu.querySelectorAll('a')].forEach((link) => {
     const linkPath = new URL(link.href, window.location.href).pathname.replace(/index\.html$/, '');
     const pagePath = window.location.pathname.replace(/index\.html$/, '');
     if (linkPath === pagePath) link.setAttribute('aria-current', 'page');
   });
+
+  if (network && networkSummary) {
+    const mainItems = [...menu.children].filter(item => item !== languagePicker);
+    const track = document.createElement('div');
+    track.className = 'mobile-menu__track';
+    mainPanel = document.createElement('div');
+    mainPanel.className = 'mobile-menu__panel mobile-menu__panel--main';
+    mainPanel.setAttribute('aria-label', labels.featured === 'Featured Women' ? 'Main menu' : '');
+    featuredPanel = document.createElement('div');
+    featuredPanel.className = 'mobile-menu__panel mobile-menu__panel--featured';
+    featuredPanel.setAttribute('aria-label', labels.featured);
+    featuredPanel.setAttribute('aria-hidden', 'true');
+    featuredPanel.inert = true;
+    languagePanel = document.createElement('div');
+    languagePanel.className = 'mobile-menu__panel mobile-menu__panel--language';
+    languagePanel.setAttribute('aria-label', labels.language);
+    languagePanel.setAttribute('aria-hidden', 'true');
+    languagePanel.inert = true;
+
+    featuredTrigger = document.createElement('button');
+    featuredTrigger.type = 'button';
+    featuredTrigger.className = 'mobile-link mobile-menu__forward';
+    featuredTrigger.innerHTML = `<span>${networkSummary.textContent.trim()}</span><span aria-hidden="true">→</span>`;
+    featuredTrigger.setAttribute('aria-controls', 'mobileFeaturedMenu');
+    featuredTrigger.setAttribute('aria-expanded', 'false');
+    if (networkSummary.classList.contains('is-current') || networkLinks.some(link => link.getAttribute('aria-current') === 'page')) {
+      featuredTrigger.classList.add('is-current');
+    }
+
+    languageTrigger = document.createElement('button');
+    languageTrigger.type = 'button';
+    languageTrigger.className = 'mobile-link mobile-menu__forward mobile-menu__language-trigger';
+    languageTrigger.innerHTML = `<span>${labels.language}</span><span class="mobile-menu__language-value">${siteLanguage.current().toUpperCase()}</span><span aria-hidden="true">→</span>`;
+    languageTrigger.setAttribute('aria-controls', 'mobileLanguageMenu');
+    languageTrigger.setAttribute('aria-expanded', 'false');
+
+    mainItems.forEach(item => {
+      if (item === network) mainPanel.appendChild(featuredTrigger);
+      else mainPanel.appendChild(item);
+    });
+
+    featuredPanel.id = 'mobileFeaturedMenu';
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'mobile-menu__back';
+    back.innerHTML = `<span aria-hidden="true">←</span><span>${labels.back}</span>`;
+    featuredPanel.appendChild(back);
+    const heading = document.createElement('p');
+    heading.className = 'mobile-menu__title';
+    heading.textContent = networkSummary.textContent.trim();
+    featuredPanel.appendChild(heading);
+    networkLinks.forEach(link => {
+      link.classList.remove('mobile-link--sub');
+      featuredPanel.appendChild(link);
+    });
+
+    mainPanel.appendChild(languageTrigger);
+    languagePanel.id = 'mobileLanguageMenu';
+    const languageBack = document.createElement('button');
+    languageBack.type = 'button';
+    languageBack.className = 'mobile-menu__back';
+    languageBack.innerHTML = `<span aria-hidden="true">←</span><span>${labels.back}</span>`;
+    languagePanel.appendChild(languageBack);
+    const languageHeading = document.createElement('p');
+    languageHeading.className = 'mobile-menu__title';
+    languageHeading.textContent = labels.language;
+    languagePanel.appendChild(languageHeading);
+    languageLinks.forEach(link => {
+      link.className = 'mobile-link mobile-link--language';
+      if (link.getAttribute('aria-current') === 'true') link.setAttribute('aria-current', 'page');
+      languagePanel.appendChild(link);
+    });
+
+    track.append(mainPanel, featuredPanel, languagePanel);
+    menu.replaceChildren(track);
+
+    const showMain = ({ focusTarget = null } = {}) => {
+      menu.classList.remove('is-featured-open', 'is-language-open');
+      mainPanel.inert = false;
+      mainPanel.removeAttribute('aria-hidden');
+      featuredPanel.inert = true;
+      featuredPanel.setAttribute('aria-hidden', 'true');
+      languagePanel.inert = true;
+      languagePanel.setAttribute('aria-hidden', 'true');
+      featuredTrigger.setAttribute('aria-expanded', 'false');
+      languageTrigger.setAttribute('aria-expanded', 'false');
+      menu.scrollLeft = 0;
+      focusTarget?.focus({ preventScroll: true });
+    };
+
+    const showFeatured = () => {
+      menu.classList.add('is-featured-open');
+      mainPanel.inert = true;
+      mainPanel.setAttribute('aria-hidden', 'true');
+      featuredPanel.inert = false;
+      featuredPanel.removeAttribute('aria-hidden');
+      languagePanel.inert = true;
+      languagePanel.setAttribute('aria-hidden', 'true');
+      featuredTrigger.setAttribute('aria-expanded', 'true');
+      languageTrigger.setAttribute('aria-expanded', 'false');
+      menu.scrollLeft = 0;
+      back.focus({ preventScroll: true });
+    };
+
+    const showLanguage = () => {
+      menu.classList.remove('is-featured-open');
+      menu.classList.add('is-language-open');
+      mainPanel.inert = true;
+      mainPanel.setAttribute('aria-hidden', 'true');
+      featuredPanel.inert = true;
+      featuredPanel.setAttribute('aria-hidden', 'true');
+      languagePanel.inert = false;
+      languagePanel.removeAttribute('aria-hidden');
+      featuredTrigger.setAttribute('aria-expanded', 'false');
+      languageTrigger.setAttribute('aria-expanded', 'true');
+      menu.scrollLeft = 0;
+      languageBack.focus({ preventScroll: true });
+    };
+
+    featuredTrigger.addEventListener('click', showFeatured);
+    languageTrigger.addEventListener('click', showLanguage);
+    back.addEventListener('click', () => showMain({ focusTarget: featuredTrigger }));
+    languageBack.addEventListener('click', () => showMain({ focusTarget: languageTrigger }));
+    menu._showMainPanel = showMain;
+  }
+
+  const visibleFocusables = () => [...menu.querySelectorAll('a, button')].filter(item => !item.closest('[inert]'));
 
   function open(){
     previouslyFocused = document.activeElement;
@@ -638,7 +792,12 @@ function initMobileMenu(){
     btn.setAttribute('aria-label', 'Close menu');
     document.body.classList.add('menu-open');
     requestAnimationFrame(() => {
-      (menu.querySelector('[aria-current="page"]') || focusables[0])?.focus();
+      const current = menu.querySelector('[aria-current="page"]');
+      if (current?.closest('.mobile-menu__panel--featured')) {
+        featuredTrigger?.focus();
+      } else {
+        (current || visibleFocusables()[0])?.focus();
+      }
     });
   }
 
@@ -648,6 +807,7 @@ function initMobileMenu(){
     btn.setAttribute('aria-expanded', 'false');
     btn.setAttribute('aria-label', 'Open menu');
     document.body.classList.remove('menu-open');
+    menu._showMainPanel?.({ focusTrigger: false });
     if (returnFocus && previouslyFocused instanceof HTMLElement) previouslyFocused.focus();
   }
 
@@ -675,12 +835,17 @@ function initMobileMenu(){
     if (menu.hidden) return;
     if (e.key === 'Escape') {
       e.preventDefault();
+      if (menu.classList.contains('is-featured-open') || menu.classList.contains('is-language-open')) {
+        const target = menu.classList.contains('is-language-open') ? languageTrigger : featuredTrigger;
+        menu._showMainPanel?.({ focusTarget: target });
+        return;
+      }
       close({ returnFocus: true });
       return;
     }
 
     if (e.key === 'Tab') {
-      const focusable = [btn, ...focusables];
+      const focusable = [btn, ...visibleFocusables()];
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
       if (e.shiftKey && document.activeElement === first) {
@@ -953,7 +1118,79 @@ const cookieConsent = {
   }
 };
 
+const siteLanguage = {
+  key: 'wiws-language',
+  supported: ['en', 'es', 'it', 'vi'],
+
+  current() {
+    const segment = window.location.pathname.split('/').filter(Boolean)[0];
+    return this.supported.includes(segment) && segment !== 'en' ? segment : 'en';
+  },
+
+  pagePath() {
+    const parts = window.location.pathname.split('/').filter(Boolean);
+    if (this.supported.includes(parts[0]) && parts[0] !== 'en') parts.shift();
+    if (parts.at(-1) === 'index.html') parts.pop();
+    return parts.join('/');
+  },
+
+  urlFor(language) {
+    const page = this.pagePath();
+    const root = language === 'en' ? '/' : `/${language}/`;
+    return page ? `${root}${page}/` : root;
+  },
+
+  createPicker(className) {
+    const current = this.current();
+    const nav = document.createElement('nav');
+    nav.className = className;
+    nav.setAttribute('aria-label', document.documentElement.lang === 'es-MX'
+      ? 'Seleccionar idioma'
+      : document.documentElement.lang === 'it'
+        ? 'Seleziona lingua'
+        : document.documentElement.lang === 'vi'
+          ? 'Chọn ngôn ngữ'
+          : 'Select language');
+
+    this.supported.forEach(language => {
+      const link = document.createElement('a');
+      link.href = this.urlFor(language);
+      link.lang = language === 'es' ? 'es-MX' : language;
+      link.hreflang = language;
+      link.textContent = language.toUpperCase();
+      link.dataset.language = language;
+      if (language === current) link.setAttribute('aria-current', 'true');
+      link.addEventListener('click', () => localStorage.setItem(this.key, language));
+      nav.appendChild(link);
+    });
+
+    return nav;
+  },
+
+  createDesktopMenu() {
+    const current = this.current();
+    const details = document.createElement('details');
+    details.className = 'nav-dropdown nav-language';
+    const summary = document.createElement('summary');
+    summary.className = 'nav-link nav-dropdown__trigger nav-language__trigger';
+    summary.innerHTML = `${current.toUpperCase()} <span aria-hidden="true">⌄</span>`;
+    const menu = this.createPicker('nav-dropdown__menu nav-language__menu');
+    details.append(summary, menu);
+    return details;
+  },
+
+  init() {
+    const desktopTarget = document.querySelector('.nav-right');
+    const mobileTarget = document.getElementById('mobileMenu');
+    if (desktopTarget) desktopTarget.appendChild(this.createDesktopMenu());
+    if (mobileTarget) mobileTarget.appendChild(this.createPicker('language-picker language-picker--mobile'));
+    localStorage.setItem(this.key, this.current());
+  }
+};
+
 document.addEventListener('DOMContentLoaded', () => {
+  reorderFeaturedWomenLinks();
+  siteLanguage.init();
   cookieConsent.init();
   loadProducts();
   initNetworkMenus();

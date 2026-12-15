@@ -5959,11 +5959,12 @@ body.producer-modal-open{
 }
 
 .events-page .upcoming-events__heading h1{
-  max-width: 8ch;
+  max-width: none;
   margin: 22px 0 0;
   color: #fff;
   font: 400 clamp(56px, 7vw, 92px)/.9 "headerfont", ui-serif, Georgia, serif;
   letter-spacing: -.025em;
+  white-space: nowrap;
 }
 
 .events-page .upcoming-events .producers-eyebrow{
@@ -6042,7 +6043,7 @@ body.producer-modal-open{
 
   .events-page .upcoming-events__heading h1{
     max-width: none;
-    font-size: clamp(62px, 18vw, 94px);
+    font-size: clamp(42px, 13vw, 72px);
   }
 
   .events-page .upcoming-event{
@@ -6193,7 +6194,7 @@ body.producer-modal-open{
   }
 
   body.menu-open{
-    overflow: hidden;
+    overflow: clip;
     overscroll-behavior: none;
   }
 
@@ -6280,16 +6281,13 @@ body.producer-modal-open{
     position: fixed;
     inset: var(--navH) 0 0;
     z-index: 9998;
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    padding: 18px max(20px, env(safe-area-inset-right)) calc(30px + env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
-    overflow-y: auto;
+    display: block;
+    padding: 0;
+    overflow: hidden;
     background:
       radial-gradient(circle at 100% 0, rgba(255,255,255,.12), transparent 34%),
       linear-gradient(155deg, #985398 0%, #713671 72%, #5b2b5b 100%);
     box-shadow: inset 0 1px rgba(255,255,255,.08);
-    counter-reset: mobileNav;
     overscroll-behavior: contain;
   }
 
@@ -6297,9 +6295,35 @@ body.producer-modal-open{
     display: none !important;
   }
 
+  .mobile-menu__track{
+    display: grid;
+    grid-template-columns: repeat(3, 33.333333%);
+    width: 300%;
+    height: 100%;
+    transform: translateX(0);
+    transition: transform 280ms cubic-bezier(.22,.61,.36,1);
+  }
+
+  .mobile-menu.is-featured-open .mobile-menu__track{
+    transform: translateX(-33.333333%);
+  }
+
+  .mobile-menu.is-language-open .mobile-menu__track{
+    transform: translateX(-66.666667%);
+  }
+
+  .mobile-menu__panel{
+    width: 100%;
+    height: 100%;
+    padding: 18px max(20px, env(safe-area-inset-right)) calc(30px + env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+    overflow-y: auto;
+    box-sizing: border-box;
+    overscroll-behavior: contain;
+  }
+
   .mobile-link{
     display: grid;
-    grid-template-columns: 34px minmax(0, 1fr) 20px;
+    grid-template-columns: minmax(0, 1fr) 20px;
     min-height: 58px;
     padding: 10px 8px;
     align-items: center;
@@ -6311,17 +6335,7 @@ body.producer-modal-open{
     font-weight: 400;
     line-height: 1;
     letter-spacing: -.015em;
-    counter-increment: mobileNav;
     transition: padding 180ms ease, color 180ms ease, background-color 180ms ease;
-  }
-
-  .mobile-link::before{
-    content: "0" counter(mobileNav);
-    color: rgba(255,255,255,.54);
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .1em;
   }
 
   .mobile-link::after{
@@ -6352,8 +6366,58 @@ body.producer-modal-open{
     font-size: 24px;
   }
 
+  .mobile-menu__forward{
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid rgba(255,255,255,.16);
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .mobile-menu__forward::after{ content: none; }
+
+  .mobile-menu__language-trigger{
+    grid-template-columns: minmax(0, 1fr) auto 20px;
+  }
+
+  .mobile-menu__language-value{
+    margin-right: 10px;
+    font: 700 12px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: .12em;
+  }
+
+  .mobile-menu__forward.is-current{
+    color: #fff;
+    background: rgba(255,255,255,.12);
+  }
+
+  .mobile-menu__back{
+    display: inline-flex;
+    min-height: 44px;
+    margin: 0 0 18px;
+    padding: 8px 4px;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255,255,255,.9);
+    border: 0;
+    background: transparent;
+    font: 700 14px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .mobile-menu__title{
+    margin: 0 0 12px;
+    color: rgba(255,255,255,.68);
+    font: 700 12px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+
   .mobile-network{
-    display: block;
+    display: none;
     flex: 0 0 auto;
     width: 100%;
   }
@@ -6858,3 +6922,93 @@ body.producer-modal-open{
 .speaker-modal__event strong{font-size:1.05rem}
 .speaker-modal__disclaimer{margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(91,39,91,.2);font-size:.78rem;line-height:1.5;color:#6e5a6e}
 @media(max-width:700px){.speaker-filters{grid-template-columns:1fr;gap:1.25rem}.speaker-event>h3,.speaker-empty{font-size:clamp(1.8rem,9vw,2.8rem)}}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("./assets/fonts/be-vietnam-pro/BeVietnamPro-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("./assets/fonts/be-vietnam-pro/BeVietnamPro-SemiBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("./assets/fonts/be-vietnam-pro/BeVietnamPro-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Language selector */
+.nav-language { margin-left: .15rem; }
+.nav-language__trigger { gap: .25rem; }
+.nav-language__menu {
+  right: 0;
+  left: auto;
+  min-width: 5.5rem;
+}
+.nav-language__menu a[aria-current="true"] {
+  color: #70336c;
+  background: #f2e8f1;
+}
+.language-picker--mobile { display: none !important; }
+
+.home-page .row .card.home-featured-counts{
+  display: grid;
+  padding: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  justify-content: stretch;
+}
+.home-featured-counts a{
+  display: flex;
+  min-height: 100%;
+  padding: clamp(24px, 4vw, 54px) clamp(14px, 2.5vw, 34px);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+  transition: color .2s ease, background-color .2s ease;
+}
+.home-featured-counts a + a{ border-left: 1px solid rgba(112, 51, 108, .2); }
+.home-featured-counts a:hover,
+.home-featured-counts a:focus-visible{
+  color: #fff;
+  background: #70336c;
+  outline: none;
+}
+.home-featured-counts strong{
+  font: 400 clamp(48px, 6vw, 88px)/.85 "headerfont", ui-serif, Georgia, serif;
+}
+.home-featured-counts span{
+  font: 700 clamp(11px, 1.1vw, 14px)/1.2 system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+html[lang="vi"] body {
+  font-family: "Be Vietnam Pro", Arial, sans-serif;
+}
+
+@media (max-width: 900px) {
+  .nav-language { display: none; }
+  .home-page .row .card.home-featured-counts{
+    padding: 0;
+    grid-template-columns: 1fr;
+  }
+  .home-featured-counts a{ min-height: 110px; }
+  .home-featured-counts a + a{
+    border-top: 1px solid rgba(112, 51, 108, .2);
+    border-left: 0;
+  }
+}
