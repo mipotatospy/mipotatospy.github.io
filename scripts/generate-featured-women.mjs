@@ -12,7 +12,7 @@ const columns = [
 const pages = [
   {key:'producer',dir:'producers',label:'Women Producers',aria:'Women producer profiles'},
   {key:'mentor',dir:'mentors',label:'Mentors',aria:'Mentor profiles'},
-  {key:'author',dir:'authors',label:'Authors',aria:'Author profiles'},
+  {key:'author',dir:'authors',label:'Others',aria:'Other featured women profiles'},
   {key:'speaker',dir:'speakers',label:'Speakers',aria:'Speaker profiles'}
 ];
 

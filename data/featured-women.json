@@ -1460,8 +1460,8 @@
     ],
     "linkedInUrl": "https://es.linkedin.com/in/paz-austin-qui%C3%B1ones-267b58147",
     "email": "",
-    "instagramHandle": "",
-    "instagramUrl": "",
+    "instagramHandle": "https://www.instagram.com/pazaustinq/",
+    "instagramUrl": "https://www.instagram.com/pazaustinq/",
     "personalBio": "",
     "companyBio": "",
     "generalBio": "Paz Austin is General Director of PAZ AUSTIN W&S CONSULTANT, specializing in marketing, communications and business development for the wine industry. With more than ten years of experience, she focuses on leadership, entrepreneurship and wine experiences while advancing female leadership, innovation and professional collaboration in Mexico’s wine sector.",
@@ -2434,6 +2434,47 @@
     },
     "sources": [
       "https://www.grappanonino.it/en/"
+    ]
+  },
+  {
+    "id": "meghan-maine",
+    "displayName": "Meghan Maine",
+    "companies": [
+      {
+        "name": "Meghan's Mark",
+        "url": "https://www.meghansmark.com/"
+      }
+    ],
+    "linkedInUrl": "",
+    "email": "",
+    "instagramHandle": "",
+    "instagramUrl": "",
+    "personalBio": "",
+    "companyBio": "",
+    "generalBio": "Meghan Maine is a Chicago-area calligrapher, engraver and painter specializing in on-site events and luxury brand activations. Through Meghan’s Mark, she creates live personalization experiences and studio commissions using hand engraving, pointed-pen and brush-pen calligraphy, painting and hot-foil lettering.",
+    "imagePath": "assets/producers/meghan-maine.webp",
+    "imageAlt": "Portrait of Meghan Maine",
+    "published": true,
+    "memberships": {
+      "producer": null,
+      "mentor": null,
+      "author": 3,
+      "speaker": null
+    },
+    "subtitles": {
+      "producer": "",
+      "mentor": "",
+      "author": "Calligrapher, Engraver and Painter · Meghan’s Mark",
+      "speaker": ""
+    },
+    "notes": {
+      "producer": "",
+      "mentor": "",
+      "author": "View profile",
+      "speaker": ""
+    },
+    "sources": [
+      "https://www.meghansmark.com/"
     ]
   }
 ]
