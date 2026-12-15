@@ -7002,13 +7002,40 @@ html[lang="vi"] body {
 
 @media (max-width: 900px) {
   .nav-language { display: none; }
-  .home-page .row .card.home-featured-counts{
-    padding: 0;
-    grid-template-columns: 1fr;
+  .home-page .home-featured-row{
+    width: 100%;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
   }
-  .home-featured-counts a{ min-height: 110px; }
+  .home-page .row .card.home-featured-counts{
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    order: 1;
+  }
+  .home-featured-counts a{
+    min-width: 0;
+    min-height: 132px;
+    padding: 22px 8px;
+  }
   .home-featured-counts a + a{
-    border-top: 1px solid rgba(112, 51, 108, .2);
-    border-left: 0;
+    border-top: 0;
+    border-left: 1px solid rgba(112, 51, 108, .2);
+  }
+  .home-featured-counts strong{
+    font-size: clamp(38px, 11vw, 52px);
+  }
+  .home-featured-counts span{
+    font-size: clamp(9px, 2.7vw, 12px);
+    letter-spacing: .055em;
+  }
+  .home-page .home-featured-row .media{
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    order: 2;
   }
 }
