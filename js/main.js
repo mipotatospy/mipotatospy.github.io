@@ -1,3 +1,58 @@
+const pageLanguage = document.documentElement.lang === 'es-MX'
+  ? 'es'
+  : document.documentElement.lang.split('-')[0];
+const dynamicCopy = {
+  es: {
+    'Loading products…': 'Cargando productos…',
+    'No products are currently available.': 'Actualmente no hay productos disponibles.',
+    'SOLD OUT!': '¡AGOTADO!',
+    'Products could not be loaded. Please try again later.': 'No se pudieron cargar los productos. Inténtalo de nuevo más tarde.',
+    'Social media': 'Redes sociales',
+    'Women in Wine and Spirits on Instagram': 'Women in Wine and Spirits en Instagram',
+    'Women in Wine and Spirits on LinkedIn': 'Women in Wine and Spirits en LinkedIn',
+    'Sending…': 'Enviando…',
+    'Sending your message…': 'Enviando tu mensaje…',
+    'Thank you. Your message has been sent successfully.': 'Gracias. Tu mensaje se ha enviado correctamente.',
+    'Your message could not be sent. Please try again or email info@womeninwineandspirit.com.': 'No se pudo enviar tu mensaje. Inténtalo de nuevo o escribe a info@womeninwineandspirit.com.',
+    'Send': 'Enviar',
+    'Open menu': 'Abrir menú',
+    'Close menu': 'Cerrar menú'
+  },
+  it: {
+    'Loading products…': 'Caricamento dei prodotti…',
+    'No products are currently available.': 'Al momento non sono disponibili prodotti.',
+    'SOLD OUT!': 'ESAURITO!',
+    'Products could not be loaded. Please try again later.': 'Impossibile caricare i prodotti. Riprova più tardi.',
+    'Social media': 'Social media',
+    'Women in Wine and Spirits on Instagram': 'Women in Wine and Spirits su Instagram',
+    'Women in Wine and Spirits on LinkedIn': 'Women in Wine and Spirits su LinkedIn',
+    'Sending…': 'Invio in corso…',
+    'Sending your message…': 'Invio del messaggio in corso…',
+    'Thank you. Your message has been sent successfully.': 'Grazie. Il tuo messaggio è stato inviato correttamente.',
+    'Your message could not be sent. Please try again or email info@womeninwineandspirit.com.': 'Non è stato possibile inviare il messaggio. Riprova oppure scrivi a info@womeninwineandspirit.com.',
+    'Send': 'Invia',
+    'Open menu': 'Apri menu',
+    'Close menu': 'Chiudi menu'
+  },
+  vi: {
+    'Loading products…': 'Đang tải sản phẩm…',
+    'No products are currently available.': 'Hiện không có sản phẩm nào.',
+    'SOLD OUT!': 'ĐÃ BÁN HẾT!',
+    'Products could not be loaded. Please try again later.': 'Không thể tải sản phẩm. Vui lòng thử lại sau.',
+    'Social media': 'Mạng xã hội',
+    'Women in Wine and Spirits on Instagram': 'Women in Wine and Spirits trên Instagram',
+    'Women in Wine and Spirits on LinkedIn': 'Women in Wine and Spirits trên LinkedIn',
+    'Sending…': 'Đang gửi…',
+    'Sending your message…': 'Đang gửi tin nhắn của bạn…',
+    'Thank you. Your message has been sent successfully.': 'Cảm ơn bạn. Tin nhắn đã được gửi thành công.',
+    'Your message could not be sent. Please try again or email info@womeninwineandspirit.com.': 'Không thể gửi tin nhắn. Vui lòng thử lại hoặc gửi email đến info@womeninwineandspirit.com.',
+    'Send': 'Gửi',
+    'Open menu': 'Mở menu',
+    'Close menu': 'Đóng menu'
+  }
+};
+const localizedText = text => dynamicCopy[pageLanguage]?.[text] || text;
+
 const _app = {
   startScale: 0.55,
   endScale: 1.1,
@@ -523,7 +578,7 @@ async function loadProducts() {
   if (!container) return;
 
   container.setAttribute("aria-busy", "true");
-  container.innerHTML = '<p class="shop-status">Loading products…</p>';
+  container.innerHTML = `<p class="shop-status">${localizedText('Loading products…')}</p>`;
 
   try {
     const res = await fetch(API_URL);
@@ -534,7 +589,7 @@ async function loadProducts() {
 
     if (!products.length) {
       container.setAttribute("aria-busy", "false");
-      container.innerHTML = '<p class="shop-status">No products are currently available.</p>';
+      container.innerHTML = `<p class="shop-status">${localizedText('No products are currently available.')}</p>`;
       return;
     }
 
@@ -552,7 +607,7 @@ async function loadProducts() {
           <p class="stripe-product-price">$${price} ${currency}</p>
           <p class="stripe-product-description">${p.product_description || ""}</p>
           <button class="stripe-product-button" data-price="${p.price_id}" type="button" disabled>
-            SOLD OUT!
+            ${localizedText('SOLD OUT!')}
           </button>
         </div>
       `;
@@ -565,7 +620,7 @@ async function loadProducts() {
   } catch (err) {
     console.error(err);
     container.setAttribute("aria-busy", "false");
-    container.innerHTML = '<p class="shop-status shop-status--error">Products could not be loaded. Please try again later.</p>';
+    container.innerHTML = `<p class="shop-status shop-status--error">${localizedText('Products could not be loaded. Please try again later.')}</p>`;
   }
 }
 
@@ -789,7 +844,7 @@ function initMobileMenu(){
     header.classList.add('is-menu-open');
     menu.hidden = false;
     btn.setAttribute('aria-expanded', 'true');
-    btn.setAttribute('aria-label', 'Close menu');
+    btn.setAttribute('aria-label', localizedText('Close menu'));
     document.body.classList.add('menu-open');
     requestAnimationFrame(() => {
       const current = menu.querySelector('[aria-current="page"]');
@@ -805,7 +860,7 @@ function initMobileMenu(){
     header.classList.remove('is-menu-open');
     menu.hidden = true;
     btn.setAttribute('aria-expanded', 'false');
-    btn.setAttribute('aria-label', 'Open menu');
+    btn.setAttribute('aria-label', localizedText('Open menu'));
     document.body.classList.remove('menu-open');
     menu._showMainPanel?.({ focusTrigger: false });
     if (returnFocus && previouslyFocused instanceof HTMLElement) previouslyFocused.focus();
@@ -872,12 +927,12 @@ function initSocialRail() {
 
   const rail = document.createElement('nav');
   rail.className = 'social-rail';
-  rail.setAttribute('aria-label', 'Social media');
+  rail.setAttribute('aria-label', localizedText('Social media'));
   rail.innerHTML = `
-    <a href="https://www.instagram.com/womeninwineandspiritsglobal?utm_source=ig_web_button_share_sheet&amp;stkn=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Women in Wine and Spirits on Instagram">
+    <a href="https://www.instagram.com/womeninwineandspiritsglobal?utm_source=ig_web_button_share_sheet&amp;stkn=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="${localizedText('Women in Wine and Spirits on Instagram')}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
     </a>
-    <a href="https://www.linkedin.com/company/womeninwineandspirits/posts/?feedView=all" target="_blank" rel="noopener noreferrer" aria-label="Women in Wine and Spirits on LinkedIn">
+    <a href="https://www.linkedin.com/company/womeninwineandspirits/posts/?feedView=all" target="_blank" rel="noopener noreferrer" aria-label="${localizedText('Women in Wine and Spirits on LinkedIn')}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.34 3.5A2.34 2.34 0 1 1 .66 3.5a2.34 2.34 0 0 1 4.68 0ZM.95 7h4.78v15H.95V7Zm7.69 0h4.58v2.05h.07c.63-1.21 2.2-2.49 4.52-2.49 4.84 0 5.74 3.19 5.74 7.34V22h-4.77v-7.18c0-1.71-.04-3.92-2.39-3.92-2.39 0-2.76 1.87-2.76 3.79V22H8.64V7Z"/></svg>
     </a>`;
   document.body.appendChild(rail);
@@ -938,8 +993,8 @@ function initContactForm() {
     if (!form.reportValidity() || submitButton.disabled) return;
 
     submitButton.disabled = true;
-    submitButton.textContent = 'Sending…';
-    setStatus('Sending your message…');
+    submitButton.textContent = localizedText('Sending…');
+    setStatus(localizedText('Sending your message…'));
 
     try {
       const response = await fetch(form.action, {
@@ -951,14 +1006,14 @@ function initContactForm() {
       if (!response.ok) throw new Error(`Formspree returned ${response.status}`);
 
       form.reset();
-      setStatus('Thank you. Your message has been sent successfully.', 'success');
+      setStatus(localizedText('Thank you. Your message has been sent successfully.'), 'success');
       cookieConsent.track('contact_form_submit', { form_name: 'homepage_contact' });
     } catch (error) {
       console.error('Contact form submission failed:', error);
-      setStatus('Your message could not be sent. Please try again or email info@womeninwineandspirit.com.', 'error');
+      setStatus(localizedText('Your message could not be sent. Please try again or email info@womeninwineandspirit.com.'), 'error');
     } finally {
       submitButton.disabled = false;
-      submitButton.textContent = 'Send';
+      submitButton.textContent = localizedText('Send');
     }
   });
 }

@@ -11,6 +11,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const params = new URLSearchParams(window.location.search);
   const initialLocation = params.get('location');
   const initialYear = params.get('year');
+  const language = document.documentElement.lang === 'es-MX'
+    ? 'es'
+    : document.documentElement.lang.split('-')[0];
+  const noResultsCopy = {
+    es: (location, year) => `No hay resultados para ${location}, ${year}`,
+    it: (location, year) => `Non ci sono risultati per ${location}, ${year}`,
+    vi: (location, year) => `Không có kết quả cho ${location}, ${year}`,
+    en: (location, year) => `There are no results for ${location}, ${year}`
+  };
 
   if (initialLocation && validLocations.has(initialLocation)) locationSelect.value = initialLocation;
   if (initialYear && validYears.has(initialYear)) yearSelect.value = initialYear;
@@ -147,7 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     empty.hidden = visibleCount !== 0;
     empty.textContent = visibleCount === 0
-      ? `There are no results for ${optionLabel(locationSelect)}, ${optionLabel(yearSelect)}`
+      ? (noResultsCopy[language] || noResultsCopy.en)(optionLabel(locationSelect), optionLabel(yearSelect))
       : '';
 
     const nextParams = new URLSearchParams();
