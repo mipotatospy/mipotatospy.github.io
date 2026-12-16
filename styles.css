@@ -6962,6 +6962,7 @@ body.producer-modal-open{
 
 .row .card.home-featured-counts{
   display: grid;
+  overflow: hidden;
   padding: 0;
   grid-template-columns: 1fr;
   grid-template-rows: repeat(3, minmax(0, 1fr));
@@ -7015,6 +7016,7 @@ html[lang="vi"] body {
     height: auto;
     min-height: 0;
     padding: 0;
+    border-radius: 20px;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: 1fr;
     order: 1;
